@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Sails: cuándo comprar velas y cuándo ropa | VantagePicks</title>
+    <meta name="description" content="Las velas One Design tienen un 10% fijo y envío gratis; la ropa, hasta un 30%. Por qué son dos compras distintas y en qué orden hacerlas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Sportswear &middot; Northsails</span>
+                <h1>NORTH SAILS: CUÁNDO COMPRAR VELAS Y CUÁNDO ROPA</h1>
+                <p class="dek">En la portada de North Sails conviven dos ofertas con la misma forma y distinto fondo: hasta un 30% en apparel y sailing gear, y un <strong>10% en velas One Design con envío gratuito</strong>. Un navegante que llega buscando una vela ve primero el 30% y hace la cuenta con el número equivocado. Un comprador de ropa ve el 10% y lo descarta por pequeño. Las dos lecturas fallan por lo mismo: son dos compras de naturaleza distinta, con ciclos distintos, y la única decisión útil es saber en cuál de las dos estás antes de mirar el descuento.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 11 August 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>La vela se elige por clase, no por descuento</h2>
+        <p>Una vela One Design pertenece a una clase de barco concreta, y eso significa que la decisión ya está tomada antes de entrar en la tienda: o tu barco es de esa clase o la vela no te sirve. Por eso el 10% no es un argumento de compra, es un ajuste de precio sobre una compra que ya estaba decidida. Aquí el orden correcto es el inverso al de la ropa: primero se confirma la clase y el modelo, después se mira la ficha, y solo al final se comprueba que la categoría entra en la promoción. Si empiezas por el porcentaje, acabarás comparando velas de clases que no son la tuya.</p>
+        <h2>El envío gratuito pesa más en una vela</h2>
+        <p>La promoción de las velas añade envío gratuito, y ese detalle vale más de lo que parece en un producto voluminoso, que viaja en un paquete largo y que rara vez es barato de transportar. En ropa, el envío es una línea menor del total; en una vela, puede ser una parte relevante. Pero atención a la formulación de la página: el envío gratuito acompaña a las One Design Sails, no a todo el sitio. Si tu cesta mezcla una vela y dos prendas, no des por hecho que todo viaja gratis: compruébalo en el carrito antes de cerrar.</p>
+        <h2>La ropa funciona al revés</h2>
+        <p>En apparel y sailing gear la rebaja es un máximo del 30%, no una tarifa. Eso obliga a abrir cada ficha para saber qué prenda está rebajada y cuánto, porque dos chaquetas de la misma colección pueden tener descuentos distintos. Es la diferencia de comportamiento entre los dos mundos: en las velas el porcentaje es fijo y la selección es tuya; en la ropa el porcentaje es variable y la selección la hace la campaña. Si vienes por ropa, la pregunta no es cuánto descuentan, sino qué prenda concreta merece la pena a su precio real.</p>
+        <table class="scores">
+            <thead><tr><th>Qué compras</th><th>Rebaja en la página</th><th>Qué comprobar antes</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Apparel</td><td>hasta un 30%</td><td>el descuento real de la prenda concreta, no el máximo</td></tr>
+            <tr>
+            <td>Sailing Gear</td><td>hasta un 30%</td><td>misma campaña, otra colección y otro stock</td></tr>
+            <tr>
+            <td>Velas One Design</td><td>10% y envío gratuito</td><td>que la vela buscada esté en esa categoría</td></tr>
+            <tr>
+            <td>Código de bienvenida</td><td>10% en la próxima compra de apparel</td><td>velas y productos North Actionsports Group excluidos</td></tr>
+            <tr>
+            <td>Cuenta de socio</td><td>ofertas y eventos solo para miembros</td><td>se ven después de iniciar sesión</td></tr>
+            <tr>
+            <td>Destino de envío</td><td>país e idioma</td><td>determina precio, moneda y condiciones</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=257eYnCivd4RQ2_bvYYhECHVDZBi7OenHv4KKthnk5mJgtiJ2frfwKyl4PI_b64756_baCw_aeEyf6raRabD73A6HLbp0gUSOyi6CXqeiw_c_c&new=https%3A%2F%2Fwww.northsails.com%2Fen-es%2F" target="_blank" rel="sponsored nofollow noopener">Shop Northsails</a>.</p>
+        <h2>El código de bienvenida no sirve para una vela</h2>
+        <p>La página ofrece un 10% de descuento en la próxima compra de apparel a cambio de suscribirse a la newsletter, y en la misma frase excluye las velas y los productos de North Actionsports Group. Es una frase muy informativa: marca exactamente dónde está el margen protegido. En la práctica, el código es para quien compra una chaqueta o un jersey, y no sirve de nada en una vela. Tampoco dice la página si se puede combinar con la campaña en curso, así que esa comprobación se hace en el carrito, no en el banner.</p>
+        <h2>Iniciar sesión antes de comparar</h2>
+        <p>El sitio indica que los miembros acceden a promociones, ofertas y eventos reservados, lo que implica tener cuenta. Es el tercer resorte y el único invisible: hay condiciones que solo aparecen después de entrar. Merece la pena comparar la misma ficha desconectado y conectado antes de decidir. No esperes milagros: una cuenta no convierte una vela en una ganga, pero sí puede añadir una línea de descuento en ropa y abrir la puerta a las ventas privadas.</p>
+        <h2>Lo que la portada no te dice</h2>
+        <p>La portada no muestra precios: muestra campañas, bloques de productos y dos líneas de descuento. Eso significa que cualquier presupuesto que fijes mirando la home es una suposición. El precio de una vela depende de la clase y del modelo, y el de una prenda de la ficha concreta; ninguno de los dos aparece en el banner. La consecuencia práctica es que la portada sirve para decidir qué comprar y la ficha para decidir cuánto cuesta. Mezclar los dos usos es lo que produce la sensación de que la tienda es cara o barata según el día.</p>
+        <h2>Seis comprobaciones antes de pagar</h2>
+        <ul>
+            <li>Elige país de envío e idioma antes de comparar, o los precios no serán los tuyos.</li>
+            <li>Decide la clase del barco antes de mirar el 10% de las velas.</li>
+            <li>No apliques el máximo del 30% a una prenda concreta: abre la ficha.</li>
+            <li>Usa el código de bienvenida solo en apparel, nunca en velas.</li>
+            <li>Comprueba en el carrito si el envío gratuito cubre toda la cesta o solo las velas.</li>
+            <li>Inicia sesión antes de comparar para ver las condiciones de miembro.</li>
+        </ul>
+        <blockquote><p>Una vela no se compra por el porcentaje, y una prenda no se compra por el máximo: son dos cálculos que se hacen en momentos distintos.</p></blockquote>
+        <h2>El orden que funciona</h2>
+        <p>Si vienes por una vela, confirma clase, modelo y categoría, y trata el 10% y el envío gratuito como el cierre de una decisión ya tomada. Si vienes por ropa, elige primero la prenda y después mira qué descuento tiene realmente, sin dar por hecho el 30%. Y si necesitas las dos cosas, sepáralas: una compra de velas con su envío y otra de ropa con su código. Dos totales claros valen más que una cesta única donde confías en que el porcentaje correcto se aplique a la mitad correcta.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=257eYnCivd4RQ2_bvYYhECHVDZBi7OenHv4KKthnk5mJgtiJ2frfwKyl4PI_b64756_baCw_aeEyf6raRabD73A6HLbp0gUSOyi6CXqeiw_c_c&new=https%3A%2F%2Fwww.northsails.com%2Fen-es%2F" target="_blank" rel="sponsored nofollow noopener">Ver la tienda</a></p>
+        </div>
+        <p>Los descuentos, exclusiones y condiciones de envío son los que muestra la página en el momento de la compra; conviene revisarlos en el carrito después de elegir el país de destino.</p>
+        <p style="font-size:13px;color:#888;">Northsails 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=257eYnCivd4RQ2_bvYYhECHVDZBi7OenHv4KKthnk5mJgtiJ2frfwKyl4PI_b64756_baCw_aeEyf6raRabD73A6HLbp0gUSOyi6CXqeiw_c_c&new=https%3A%2F%2Fwww.northsails.com%2Fen-es%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

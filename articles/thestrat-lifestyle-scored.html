@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Strat: which room, which offer, which tower ticket | VantagePicks</title>
+    <meta name="description" content="Nine room categories, a $1,000 weekly roulette tournament and the tallest observation tower in the US: how to book The Strat by trip type.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Lifestyle &middot; Thestrat</span>
+                <h1>THE STRAT: WHICH ROOM, WHICH OFFER, WHICH TOWER TICKET</h1>
+                <p class="dek">The Strat sells three different stays under one roof: a tower visit, a gaming trip and a room with a view. The booking page mixes all three, so the room list - Select, Elite, Elevate, Classic Grand, Boulevard, Tower, Elevated Tower, Classic Family, Elevated Boulevard - arrives before you have decided which of the three trips you are taking. Deciding that first makes the room choice almost mechanical: the tower trip needs one night and a late checkout, the gaming trip needs proximity to the casino floor, and the view trip needs a category high enough to make the elevator worth it.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 2 July 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>Rooms: four names, two footprints</h2>
+        <p>The categories split into two shapes. Select, Elite and Elevate come as King or Queen, which is the standard room block. Above them sit the suites: Classic Grand, Boulevard, Tower, Elevated Tower, Classic Family and Elevated Boulevard. Two footprints appear on the page, 574 square feet and 750 square feet, and both are described with a king bed and a sofa. Which footprint belongs to which name is the detail to check on the room you are actually reserving, because the difference between 574 and 750 square feet is the difference between a room and a small apartment.</p>
+        <h2>What is actually on the property</h2>
+        <table class="scores">
+            <thead><tr><th>Part of the resort</th><th>What is there</th><th>Why it changes the booking</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Tower and Observation Deck</td><td>the tallest observation tower in the United States</td><td>the reason to pay for a high floor or a tower ticket</td></tr>
+            <tr>
+            <td>Thrill rides and SkyJump</td><td>rides attached to the tower</td><td>a daytime plan, and weather-dependent</td></tr>
+            <tr>
+            <td>Casino</td><td>an 80,000 square foot floor</td><td>the reason to book a room near the elevator bank</td></tr>
+            <tr>
+            <td>Dining</td><td>Top of the World steakhouse, CHI Asian Kitchen, McCall's, Nunzio's Pizzeria, STRAT Cafe, 108 Eats, PT's Wings and Sports, Starbucks, Quick Bites</td><td>reservations matter more than room choice on a weekend</td></tr>
+            <tr>
+            <td>Shows</td><td>Rouge and the LA Comedy Club</td><td>an evening plan that pairs with a tower visit</td></tr>
+            <tr>
+            <td>Swim and Social</td><td>pool, bar and cafe</td><td>a reason to stay on property in the afternoon</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4465X5ztbcs7bFjXbdJwWHEmwgBJOguOyMjce3eVUJxddlbecRmon3LKi5OANxBIJk1UVyxk_a6RVX8ZIm5aAvHxGNIU3vQWplLfErg_c_c&new=https%3A%2F%2Fthestrat.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Thestrat</a>.</p>
+        <h2>Offers that change the total</h2>
+        <p>The special offers page carries more than a room rate. There is a senior discount, a U.S. military discount and 50 percent off tower admission for Vegas locals, which is the only offer that applies to a ticket rather than a stay. On the hotel side there is a Fall All In package, a room and breakfast buffet rate at the Strat Cafe, a non-refundable special rate and a Black Friday presale. The non-refundable rate is the one to read twice: it is cheaper because the flexibility is gone, and a Las Vegas trip is exactly the kind that moves.</p>
+        <h2>Dining is part of the booking</h2>
+        <p>Nine food and drink options sit inside the resort, and they are not interchangeable. Top of the World is the special-occasion table, CHI covers Asian, McCall's and PT's are the casual options, the Strat Cafe handles breakfast, and 108 Eats and Quick Bites cover the gaps. On a holiday weekend - Thanksgiving, Christmas, New Year's Eve - the page lists dedicated menus and specials for several of them, and those are the nights when walking in without a reservation is a gamble. Booking the table at the same time as the room is the single most useful thing a first-time visitor can do.</p>
+        <h2>Shows, the tower and the queue</h2>
+        <p>Rouge and the LA Comedy Club are the two evening shows on the site, and both pair naturally with a tower visit rather than competing with it. The tower itself is the anchor: the observation deck, the thrill rides and SkyJump all sit on the same structure, and 50 percent off tower admission for locals suggests the deck is priced as an attraction in its own right. If the plan is to go up at sunset, the ticket and the timing matter more than the room category - a high floor does not include the deck.</p>
+        <p>Two practical notes about the queue. The rides and SkyJump are outside, so a windy or wet evening can close them while the deck stays open, which is worth knowing before buying a combined ticket. And the comedy club and Rouge are separate bookings from the room, so a stay that looks like one purchase on the site is really three: room, show, tower. Deciding the order of those three is the same exercise as choosing the room.</p>
+        <h2>If the trip is about gaming</h2>
+        <p>The casino promotions are worth scanning before booking, not after. A $1,000 weekly Roulette Stadium Tournament, weekly mini crapless craps tournaments, a Golden Casino Linked Progressive and a Golden Linked 21+3 progressive all run on schedules rather than on demand. A trip planned around one of them needs a room for the right night, which is a different constraint from a trip planned around a show. For everyone else, the gaming floor is simply the reason the lobby is busy at two in the morning.</p>
+        <h2>Five checks before you reserve</h2>
+        <ul>
+            <li>Decide the trip first: tower, gaming or room, because the room list follows from it.</li>
+            <li>Read the square footage on the specific category rather than on the page as a whole.</li>
+            <li>Check whether the rate is refundable before choosing the non-refundable special.</li>
+            <li>Book the restaurant with the room if the stay includes a holiday weekend.</li>
+            <li>Ask whether the tower ticket is included, since a high floor is not the observation deck.</li>
+        </ul>
+        <blockquote><p>Book the trip you are taking and the room follows; book the room first and you will spend the stay working out why you are there.</p></blockquote>
+        <h2>The short answer</h2>
+        <p>For a first visit, one night in a Select or Elite room, a tower ticket and a table at Top of the World is the whole trip in three decisions. For a weekend with a show, book Rouge or the comedy club first and the room second. For a gaming trip, check the tournament calendar before the room list. For a family stay, the Classic Family suite is the one category named for the purpose. Rates are not printed on the page, so the price appears in the booking calendar - and it will differ by night far more than it differs by room category.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4465X5ztbcs7bFjXbdJwWHEmwgBJOguOyMjce3eVUJxddlbecRmon3LKi5OANxBIJk1UVyxk_a6RVX8ZIm5aAvHxGNIU3vQWplLfErg_c_c&new=https%3A%2F%2Fthestrat.com%2F" target="_blank" rel="sponsored nofollow noopener">Book The Strat</a></p>
+        </div>
+        <p>Room categories, offers and show schedules are as listed on the site; rates and availability change by date, so the price shown in the booking calendar is the one that applies.</p>
+        <p style="font-size:13px;color:#888;">Thestrat 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4465X5ztbcs7bFjXbdJwWHEmwgBJOguOyMjce3eVUJxddlbecRmon3LKi5OANxBIJk1UVyxk_a6RVX8ZIm5aAvHxGNIU3vQWplLfErg_c_c&new=https%3A%2F%2Fthestrat.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

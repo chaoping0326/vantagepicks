@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schrittmacher Shop: 8 % oder 35 % – welcher Sale hier wirklich lohnt | VantagePicks</title>
+    <meta name="description" content="Acht Prozent beim Saucony, 35 Prozent beim Carhartt-Shirt: wie du die Rabattstaffel bei Schrittmacher Shop liest und welcher Sneaker sich lohnt.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Footwear &middot; Schrittmacher Shop</span>
+                <h1>SCHRITTMACHER SHOP: 8 % ODER 35 % – WELCHER SALE HIER WIRKLICH LOHNT</h1>
+                <p class="dek">Zwei Regale, zwei Kaufentscheidungen: Bei Schrittmacher Shop beginnt die Startseite mit „New Sneaker“ und „Apparel New“, und dazwischen stehen Prozentzahlen, die unterschiedlicher nicht sein könnten. Acht Prozent beim Saucony Progrid Omni 9 Daikanyama, 35 Prozent beim Carhartt-WIP-T-Shirt, 33 Prozent beim Hooded Chase Sweat. Wer die Seite nur überfliegt, sieht überall Sale und kauft am Ende das Modell mit dem kleinsten Nachlass. Wer zwei Minuten genauer hinsieht, erkennt ein Muster: Die Rabatte sind gestaffelt, und sie sagen mehr über den Lagerbestand als über die Qualität des Schuhs.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 26 June 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>Acht Prozent oder 35 Prozent – der Rabatt ist eine Staffel</h2>
+        <p>Auf der Startseite stehen 11 Prozent beim Salomon XT-Whisper Protective GORE-TEX®, 10 Prozent bei Asics Gel-NYC und Nike Air Max 95 Big Bubble, 8 Prozent beim Saucony Progrid Omni 9 Daikanyama, 17 Prozent bei der GORE-TEX-Version desselben Saucony und 35 Prozent beim Carhartt-WIP-S/S-Greatest-Flicks-T-Shirt. Das ist keine Willkür, sondern eine Preisleiter: Je tiefer der Nachlass, desto länger liegt der Artikel im Regal. Für dich heißt das, die Prozentzahl zuerst nach dem Modell zu filtern, das du ohnehin tragen würdest. Ein Schuh mit acht Prozent, der zu deinem Fuß passt, ist billiger als ein Schuh mit 35 Prozent, der im Schrank landet.</p>
+        <h2>GORE-TEX kostet Aufpreis – und lohnt nur bei echtem Wetter</h2>
+        <p>Am deutlichsten wird die Preislogik beim Salomon: Der XT-Whisper Protective GORE-TEX® steht mit 169.00€ auf 149.00€, der XT-6 GORE-TEX® mit 199.00€ ohne Streichpreis. Bei Saucony kostet der Progrid Omni 9 GORE-TEX® 199.00€ und ist auf 164.00€ reduziert, die Daikanyama-Version ohne Membran liegt bei 179.00€, reduziert auf 164.00€. Damit kosten beide Saucony-Versionen am Ende dasselbe – die Membran ist hier gratis, das ist der beste Deal der Seite. Umgekehrt gilt: Wenn du den Schuh nur im Büro und auf trockenem Asphalt trägst, zahlst du für eine Membran, die du nie brauchst, und verlierst Atmungsaktivität.</p>
+        <h2>Die Preisleiter der neuen Sneaker</h2>
+        <table class="scores">
+            <thead><tr><th>Modell</th><th>Preis</th><th>Sale</th><th>Sinnvoll für</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Adidas Samba OG – Cordura</td><td>119.00€</td><td>kein Sale</td><td>Alltag, Büro, trockene Wege</td></tr>
+            <tr>
+            <td>Saucony Shadow 5000</td><td>139.00€</td><td>kein Sale</td><td>Retro-Look, breite Straße</td></tr>
+            <tr>
+            <td>Nike Air Max III</td><td>149.00€</td><td>kein Sale</td><td>Dämpfung, langer Tag</td></tr>
+            <tr>
+            <td>Asics Gel-NYC</td><td>149.00€</td><td>10 % auf 134.00€</td><td>Pendeln, viel Gehen</td></tr>
+            <tr>
+            <td>Salomon XT-Whisper Protective GORE-TEX®</td><td>169.00€</td><td>11 % auf 149.00€</td><td>Regen, Herbst, Trail</td></tr>
+            <tr>
+            <td>Saucony Progrid Omni 9 GORE-TEX®</td><td>199.00€</td><td>17 % auf 164.00€</td><td>Winter, Nässe, Grip</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=04adloOL57WJj_bvj5QjmuDYx6IeItadKbETNgh19PnLHDgc9VqSC0qZF3ah_aq0_btWvNQUCBeCgwElAYH1_b5QNr8TcgASn_b15Bs4Xqg_c_c&new=https%3A%2F%2Fwww.schrittmacher-shop.com" target="_blank" rel="sponsored nofollow noopener">Shop Schrittmacher Shop</a>.</p>
+        <p>Die Tabelle zeigt die eigentliche Entscheidung: Zwischen 119.00€ und 199.00€ liegen 80 Euro, und der teuerste Schuh ist nicht der beste, sondern der am besten gedämpfte für nasses Gelände. Wenn dein bisheriger Schuh nach zwei Jahren an der Sohle durch ist, ist das Modell für 119.00€ die vernünftige Wahl. Wenn du im Herbst täglich unterwegs bist und keine zweite Regenkombination willst, sind die 149.00€ für den Salomon XT-Whisper die günstigere Gesamtrechnung – nicht der billigere Schuh.</p>
+        <h2>Vier Punkte vor dem Klick auf „ZUM ARTIKEL“</h2>
+        <ul>
+            <li>Größe prüfen: Die eigenen Instagram-Posts nennen EUR 40 bis 47, einzelne Modelle 41 bis 47,5 – der Sale hilft nichts, wenn deine Größe fehlt.</li>
+            <li>Streichpreis lesen, nicht Rabatt: Bei 8 Prozent ist der Unterschied zum Originalpreis kleiner als der Versandaufwand bei einer Rücksendung.</li>
+            <li>Membran nur bei Wetter: GORE-TEX® ist bei Salomon und Saucony der Preisunterschied, den du am ehesten bereust – in beide Richtungen.</li>
+            <li>Merkliste statt Warenkorb: „Zur Merkliste hinzufügen“ sammelt Modelle, ohne dass du dich an einen Preis bindest.</li>
+        </ul>
+        <h2>Apparel: Carhartt WIP ist der Rabattmotor</h2>
+        <p>Im Bereich „Apparel New“ liegen die größten Nachlässe fast ausschließlich bei Carhartt WIP: Label Script Sweat 89.00€ auf 74.00€ (16 Prozent), Hooded Chase Sweat 89.00€ auf 59.00€ (33 Prozent) und in einer zweiten Farbe auf 64.00€ (28 Prozent), S/S Chase T-Shirt 39.00€ auf 29.00€ (25 Prozent), S/S Greatest Flicks T-Shirt 45.00€ auf 29.00€ (35 Prozent). Dagegen stehen Carhartt WIP Herin Liner mit 139.00€, Gramicci Reversible Sherpa Jacket mit 199.00€ und The North Face Evryday Anorak mit 239.00€ ohne Reduzierung. Wer ein Sweat sucht, findet hier den günstigsten Einstieg des ganzen Shops; wer eine Jacke sucht, zahlt den vollen Preis.</p>
+        <h2>Die 449-Euro-Frage: zwei Jacken, kein Rabatt</h2>
+        <p>Nike ACG Misery Ridge GORE-TEX® und The North Face Snowsquall Jacket stehen beide mit 449.00€ auf der Seite, beide ohne Streichpreis. Das ist die teuerste Entscheidung des Sortiments und die einzige, bei der der Sale keine Hilfe ist. Sinnvoll ist hier nur eine Reihenfolge: erst prüfen, ob die vorhandene Jacke wirklich undicht ist, dann die Membran mit der geplanten Nutzung abgleichen, dann kaufen. Wer im Winter nur zur Bahn und zurück geht, kommt mit dem Evryday Anorak für 239.00€ aus. Die 449.00€ lohnen sich für die Tage, an denen du mehrere Stunden draußen bist und Nässe nicht verhandelbar ist.</p>
+        <h2>Instagram ist die zweite Preisliste</h2>
+        <p>Unter „Folge uns auch auf Instagram“ stehen Produkte mit Preis und Größenlauf, die nicht im Startseiten-Raster auftauchen: Asics Gel-VentX GORE-TEX® mit 129.00€, Mizuno MXR mit 109.00€, Adidas Handball Spezial Cordura mit 109.00€, Karhu x Knirps Fusion mit 169.00€, Arc’teryx Sylan 2 mit 219.00€, Arc’teryx POSTOUR mit 299.00€, Nike Air Max 95 Big Bubble GORE-TEX® mit 209.00€, dazu Lacoste Scarf mit 99.00€ und Arc’teryx Bird Word Toque mit 59.00€. Das ist praktisch, weil dort auch die Größen genannt werden – und weil du siehst, welche Modelle überhaupt nachgeliefert werden.</p>
+        <blockquote><p>Der Rabatt sagt, wie lange der Schuh im Regal lag – nicht, wie gut er zu deinem Fuß passt. Erst das Modell, dann die Prozentzahl.</p></blockquote>
+        <h2>Was du hier besser nicht kaufst</h2>
+        <p>Drei Dinge lohnen sich auf dieser Seite nicht. Erstens: ein zweiter Sneaker in einer Farbe, die nur zum Sale-Prozent passt – bei 8 Prozent ist die Ersparnis zu klein, um einen Fehlkauf zu rechtfertigen. Zweitens: die teuerste Jacke als Erstkauf, solange die günstigere für dein Wetter reicht. Drittens: der Griff zur GORE-TEX-Version, wenn der Schuh überwiegend in Innenräumen getragen wird. Und ein Hinweis, der oft übersehen wird: Der Newsletter ist der einzige Ort, an dem neue Sale-Stufen angekündigt werden – die Startseite zeigt sie erst, wenn sie schon laufen.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=04adloOL57WJj_bvj5QjmuDYx6IeItadKbETNgh19PnLHDgc9VqSC0qZF3ah_aq0_btWvNQUCBeCgwElAYH1_b5QNr8TcgASn_b15Bs4Xqg_c_c&new=https%3A%2F%2Fwww.schrittmacher-shop.com" target="_blank" rel="sponsored nofollow noopener">Zum Shop von Schrittmacher</a></p>
+        </div>
+        <p>Alle genannten Preise sind die zum Zeitpunkt der Prüfung angezeigten Werte inklusive der ausgewiesenen Sale-Prozente; Größen, Farben und Rabattstufen ändern sich mit dem Lagerbestand. Verbindlich ist der Preis, der beim Bestellabschluss angezeigt wird.</p>
+        <p style="font-size:13px;color:#888;">Schrittmacher Shop 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=04adloOL57WJj_bvj5QjmuDYx6IeItadKbETNgh19PnLHDgc9VqSC0qZF3ah_aq0_btWvNQUCBeCgwElAYH1_b5QNr8TcgASn_b15Bs4Xqg_c_c&new=https%3A%2F%2Fwww.schrittmacher-shop.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

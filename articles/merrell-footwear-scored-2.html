@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merrell: trail shoe or town shoe, not both | VantagePicks</title>
+    <meta name="description" content="One boot for wet trails, one for the school run, and a sale that cuts up to 40 per cent. How to split a Merrell order so each pair does one job.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Footwear &middot; Merrell</span>
+                <h1>MERRELL: TRAIL SHOE OR TOWN SHOE, NOT BOTH</h1>
+                <p class="dek">The Merrell range reads as one big family of hiking boots, and that is the trap. Half of what is on the site is built for ground you walk on all day, and half is built for the ten minutes between the car and the door. Buying one pair to do both produces a boot that is too stiff for the school run and too soft for a ridge. Two pairs, each doing one job, usually costs less than replacing the compromise.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 28 July 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>The Moab is the anchor, and the variants matter</h2>
+        <p>The <strong>Moab 3</strong> is the boot the page leads with, described as the world's number one hiking boot and backed by forty years of trail development. The line splits three ways: the <strong>Moab 3</strong> shoe, the <strong>Moab 3 Mid</strong> boot, and the <strong>Moab 3 Mid GORE-TEX</strong> with the waterproof membrane. Then there is the <strong>Moab Speed 2</strong>, a lighter, faster version, available as a mid, as a mid GORE-TEX, and as the <strong>Moab Speed 2 Thermo Mid Waterproof</strong> for cold weather. If you are buying one trail boot, the Mid GORE-TEX is the sensible default.</p>
+        <table class="scores">
+            <thead><tr><th>If your day looks like</th><th>Buy</th><th>Why</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>A wet trail, hours on your feet</td><td>Moab 3 Mid GORE-TEX</td><td>Waterproof and breathable</td></tr>
+            <tr>
+            <td>Fast hiking, light pack</td><td>Moab Speed 2 Mid</td><td>Lighter, quicker underfoot</td></tr>
+            <tr>
+            <td>Cold-weather walking</td><td>Moab Speed 2 Thermo Mid</td><td>Insulated and waterproof</td></tr>
+            <tr>
+            <td>School run and errands</td><td>Jungle Moc Ice+ or Encore Ice 5</td><td>Slip-on, no laces</td></tr>
+            <tr>
+            <td>Snowy pavements</td><td>Thermo Snow Grip Mid</td><td>Grip first, warmth second</td></tr>
+            <tr>
+            <td>Gym and travel</td><td>Trail Glove 8 or Wrapt Sneaker</td><td>Minimal, packs flat</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=634fEah8pWBdSybribRltYc72llNaE64up1asiBewireDKWMDI8Qa3PrgU2Ua0hw3YCuiFm_byYQjwsBDgfTDiLrPDyON0uYbQDmh3A_c_c&new=https%3A%2F%2Fwww.merrell.com%2Fus%2Fen%2Fhome" target="_blank" rel="sponsored nofollow noopener">Shop Merrell</a>.</p>
+        <h2>The second pair is the one you will wear most</h2>
+        <p>The winter slip-ons, <strong>Encore Ice 5</strong>, <strong>Hut Moc 2 Slide Cozy</strong>, <strong>Winter Moc 3</strong> and <strong>Jungle Moc Ice+</strong>, are the least glamorous part of the site and the most used. A pair by the door removes the friction that makes people wear unsuitable shoes in bad weather. If your budget only stretches to one pair this season, and your week is mostly town rather than trail, this is the pair to buy, because a boot that stays in the cupboard protects nothing. Add the trail boot when the hikes are actually booked.</p>
+        <h2>Waterproof is a membrane, not a guarantee</h2>
+        <p>The <strong>Waterproof</strong> category covers several technologies, and GORE-TEX is the one named on the product titles. A waterproof boot keeps water out and, in the case of a membrane, lets vapour through. That second half is what makes a long walk comfortable. It also means the boot needs care: mud and salt clog the membrane, and a boot that is never cleaned stops breathing long before it stops being waterproof. Rinse them, dry them at room temperature, and never put them next to a radiator.</p>
+        <h2>Cold weather is a separate specification</h2>
+        <p>The <strong>Thermo</strong> styles, the <strong>Moab Speed 2 Thermo Mid</strong> and the <strong>Coldpack 3 Thermo Mid</strong> and the <strong>Thermo Snow Grip Mid</strong>, add insulation to the waterproofing. That is the right choice for standing around in the cold, and the wrong one for a fast hike in mild weather, where insulation becomes a liability. The rule is simple: buy insulation for the temperature you will be stationary in, not for the temperature on the summit photo. If you run warm and move fast, the GORE-TEX version without Thermo is the better boot.</p>
+        <p>Four decisions that keep a Merrell order simple:</p>
+        <ul>
+            <li>Write down the three walks you do most weeks, then buy for those, not for a holiday.</li>
+            <li>Pick one trail pair and one door pair; do not try to make one pair do both.</li>
+            <li>Choose GORE-TEX for wet and Thermo for cold, and accept that they are different jobs.</li>
+            <li>Try the boot with the socks you will wear, because fit changes with sock thickness.</li>
+            <li>Check the discount badge on the exact style, since the sale covers select styles only.</li>
+        </ul>
+        <h2>The barefoot line, honestly</h2>
+        <p><strong>Trail Glove 8</strong>, <strong>Wrapt Sneaker</strong>, <strong>Wrapt Mid Waterproof</strong> and <strong>Wrapt Cozy</strong> are minimalist: less cushioning, more ground feel, a wider toe box. Runners and walkers who have transitioned to that style tend to stay with it. As a first purchase they can be a shock, particularly on hard pavement, and the transition takes weeks of short walks rather than one long one. The <strong>Wrapt Mid Waterproof</strong> is the most versatile of the four because the membrane and the mid cut handle weather. If you are barefoot-curious, start there.</p>
+        <h2>Gifts, bands and the price question</h2>
+        <p>The holiday edit groups ideas into price bands, with a cluster under fifty dollars and a cluster around a hundred to a hundred and fifty, and the sale adds up to forty per cent off select styles. That structure is more useful than a single headline discount, because it tells you where the value sits. Below fifty dollars you are in socks, small accessories and entry-level slip-ons; the hundred to a hundred and fifty band is where the real boots start. If you are buying for someone else, socks and a cozy slip-on are safer than a technical boot, which depends on their foot shape.</p>
+        <blockquote><p>The best winter purchase is often the pair you can put on in four seconds at the door.</p></blockquote>
+        <h2>What to skip</h2>
+        <p>Skip buying a mountaineering-grade boot for city use, because the stiffness never pays off. Skip buying a slip-on as an only pair if you walk an hour a day. Skip the cheapest waterproof style if the membrane is the reason you are buying, because the entry price often buys a water-resistant upper rather than a membrane. And skip the assumption that a sale price means the right boot: the discount applies to select styles, and the fit matters more than the badge.</p>
+        <p>The order to shop in: decide trail or town, choose the membrane or the insulation, then the model, then the size with the right sock. Two pairs doing two jobs will outlast one compromise, and the door pair is the one that changes how often you go outside.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=634fEah8pWBdSybribRltYc72llNaE64up1asiBewireDKWMDI8Qa3PrgU2Ua0hw3YCuiFm_byYQjwsBDgfTDiLrPDyON0uYbQDmh3A_c_c&new=https%3A%2F%2Fwww.merrell.com%2Fus%2Fen%2Fhome" target="_blank" rel="sponsored nofollow noopener">Shop Merrell</a></p>
+        </div>
+        <p>The early holiday sale runs up to 40 per cent off select styles across hiking, winter boots, waterproof footwear and cozy slip-ons. Prices and the styles included change with the promotion, so confirm the discount on the boot you actually want.</p>
+        <p style="font-size:13px;color:#888;">Merrell 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=634fEah8pWBdSybribRltYc72llNaE64up1asiBewireDKWMDI8Qa3PrgU2Ua0hw3YCuiFm_byYQjwsBDgfTDiLrPDyON0uYbQDmh3A_c_c&new=https%3A%2F%2Fwww.merrell.com%2Fus%2Fen%2Fhome" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

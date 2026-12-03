@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLOT at Juicestore, Scored: Every Piece in the Line-up Ranked | VantagePicks</title>
+    <meta name="description" content="Eleven CLOT pieces graded out of 10: Superstar in Tan and Orange, the BAPE and Patchwork editions, Gazelle, Track Top, Qi Flow and the graphic tee tier. Line-up score 8.6/10.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Streetwear &middot; Sneakers</span>
+                <h1>THE CLOT LINE-UP, SCORED OUT OF 10</h1>
+                <p class="dek">Four Superstars, one Gazelle, a Track Top, a Qi Flow and a tee tier &mdash; eleven pieces from the Juicestore line-up, ranked on silhouette, styling range, real availability and how the markdown behaves. One clear buy-first, and two rungs to skip.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 4 November 2026 &nbsp;<span>|</span>&nbsp; 9 min read</div>
+            </div>
+            <div class="score-card">
+                <div class="label">Line-up Score</div>
+                <div class="score-num">8.6<small> /10</small></div>
+                <div class="score-note">Weighted across silhouette, styling range, availability and markdown behaviour.</div>
+                <div class="bars">
+                    <div>
+                        <div class="bar-row"><span>Silhouette &amp; construction</span><b>8.9</b></div>
+                        <div class="bar"><i style="width:89%"></i></div>
+                    </div>
+                    <div>
+                        <div class="bar-row"><span>Styling range</span><b>8.7</b></div>
+                        <div class="bar"><i style="width:87%"></i></div>
+                    </div>
+                    <div>
+                        <div class="bar-row"><span>Availability reality</span><b>8.0</b></div>
+                        <div class="bar"><i style="width:80%"></i></div>
+                    </div>
+                    <div>
+                        <div class="bar-row"><span>Markdown behaviour</span><b>8.6</b></div>
+                        <div class="bar"><i style="width:86%"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+            <p class="lead">A CLOT release is easy to write about and hard to score, because the interesting part is never the object. It is the edition: which colourway, how many of them, whether it will still be there next week, and whether the price you see is a price the store intends to keep.</p>
+
+            <p>This is not a hype check. We took eleven pieces from the Juicestore line-up &mdash; the adidas Originals by EDC footwear, the CLOT apparel, the graphic tee tier &mdash; and scored each out of ten. The result is a buy order: the <strong>Superstar in Tan</strong> first at 9.2, the <strong>Gazelle</strong> as the quiet alternative at 8.8, and two loud pieces scoring below their reputations.</p>
+
+            <h2>WHAT WE RATED, AND WHAT WE LEFT OUT</h2>
+            <div class="h2-rule"></div>
+            <p>We do not quote prices: the store's discount badges move week to week, so any figure would be stale by the time you read it. Every score is about the garment and the buying conditions around it. Four weighted inputs:</p>
+            <ul>
+                <li><strong>Silhouette and construction (30%)</strong> &mdash; how much of the design survives being worn rather than photographed.</li>
+                <li><strong>Styling range (25%)</strong> &mdash; how many outfits a piece belongs to, in a line built almost entirely on colourways.</li>
+                <li><strong>Availability reality (20%)</strong> &mdash; the gap between "in the line-up" and "in your size". Juicestore marks pieces <em>LIMITED STOCK</em>.</li>
+                <li><strong>Markdown behaviour (25%)</strong> &mdash; what a sale actually does to this piece. Collaboration pieces rarely go deep.</li>
+            </ul>
+
+            <div class="callout">
+                <span class="callout-label">Read this before the table</span>
+                <p>An editorial scorecard, not a lab test: the line-up, the named colourways, the stock markers and the store's published shipping and sale terms.</p>
+            </div>
+
+            <h2>THE SUPERSTAR FAMILY: FOUR EDITIONS, TWO REAL CHOICES</h2>
+            <div class="h2-rule"></div>
+            <p>The line-up carries four Superstars: <strong>Tan</strong>, <strong>Orange</strong> (the FW26 colour), the <strong>CLOT x BAPE&reg; edition in White</strong>, and the <strong>Patchwork edition in Multi</strong>. Two are wardrobe pieces, two are collector pieces, and the buying decision is different.</p>
+            <p>The Superstar is the least risky shape in the store, so the score is decided almost entirely by colourway and edition. The family sits on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8308tRwJ5ch7kyl7WCiOIKmBlIVyLpRAEIjhxBKuecS2JDKt1G9U3F4sdtqpJFbFbW1_bJcD2RcM0eq56ifg4n43aZ68NUQ9lJdB6XQ_c_c&new=https%3A%2F%2Fjuicestore.com%2F" rel="sponsored nofollow noopener">the Juicestore CLOT pages</a>, where the stock labels finish the argument.</p>
+
+            <h3>CLOT Superstar in Tan &mdash; 9.2</h3>
+            <p>The highest score here and the least exciting pick. Tan keeps the shoe in the wardrobe after the release cycle ends: it sits with denim and black trousers, and it does not demand that the rest of the outfit be CLOT.</p>
+
+            <h3>CLOT Superstar in Orange (FW26) &mdash; 9.0</h3>
+            <p>The new-season colour, and the best version of the idea that a Superstar should be the loudest thing you wear. It gives up two-tenths for one honest reason: an orange release is a season marker, and season markers date faster than neutrals.</p>
+
+            <div class="pull">Four Superstars, one shape. The score is decided by the colourway, not the shoe.</div>
+
+            <h2>THE QUIETEST PIECE: GAZELLE &mdash; 8.8</h2>
+            <div class="h2-rule"></div>
+            <p>The Gazelle comes in <strong>Linen Khaki and Blue</strong>, and those two colourways make it the only calm piece in the line-up. A low, flat, narrow silhouette in a muted upper works with wide trousers, with tailoring and with the black Track Top, and it does not read as a collab.</p>
+            <p>8.8 rather than higher, because that cuts both ways: it is the easiest piece to wear and the least distinctive thing in a CLOT drop. Buy it because you need one quiet sneaker.</p>
+
+            <h2>THE COLLAB EDITIONS: BAPE WHITE 8.6, PATCHWORK 8.1</h2>
+            <div class="h2-rule"></div>
+            <p><strong>CLOT x BAPE&reg; Superstar in White &mdash; 8.6.</strong> The stronger collaboration edition, because white is the one loud colour that also behaves like a neutral. What keeps it out of the top three is availability: a two-brand release in white is the piece most likely to be gone by the time you decide.</p>
+            <p><strong>CLOT Patchwork Superstar in Multi &mdash; 8.1.</strong> The most designed object here and the hardest to wear. Patchwork multi needs an otherwise quiet outfit, so it duplicates a role most people already filled. 8.1 is a styling score, not a quality score.</p>
+
+            <h2>APPAREL: TRACK TOP 8.4, QI FLOW 7.8</h2>
+            <div class="h2-rule"></div>
+            <p><strong>CLOT Track Top in Black &mdash; 8.4.</strong> The most useful garment in the line-up and the only one that makes the footwear look intentional. It layers over a tee and turns a pair of Superstars into an outfit.</p>
+            <p><strong>CLOT Qi Flow in Black (SS26) &mdash; 7.8.</strong> The lowest score here and the one we expect to argue about. The Qi Flow is the most specific silhouette in the drop: it does one thing, that thing is very CLOT, and it needs the rest of the wardrobe to cooperate. Most personality, wrong first purchase.</p>
+
+            <h2>THE TEE TIER: 8.3, 8.2 AND 7.9</h2>
+            <div class="h2-rule"></div>
+            <p>Three named graphic tees plus the <strong>CLOT Graphic Tee 2026 series</strong>, and this is where the line-up is most forgiving: tees are the entry price of a collab wardrobe.</p>
+            <p><strong>FC Flower in Black &mdash; 8.3</strong> is the pick of the tier; a black graphic tee is the most wearable CLOT object in the store and pairs with everything above it here. <strong>FC in White &mdash; 8.2</strong> is the summer counterpart, a tenth lower only because white has a shorter useful life. <strong>Dragon in Pink &mdash; 7.9</strong> is the boldest and hardest to build around, and at tee level the cheapest way to test whether you actually like the line. The <strong>Graphic Tee 2026 series scores 8.0</strong> as a group.</p>
+
+            <h2>THE FULL SCORECARD</h2>
+            <div class="h2-rule"></div>
+            <p>Eleven pieces, same four criteria, ranked. No prices &mdash; the store's live pricing and badges are the only numbers worth trusting.</p>
+
+            <div class="table-wrap">
+                <table class="scores">
+                    <thead>
+                        <tr><th>Piece</th><th>Score</th><th>Type</th><th>Why it scores here</th><th>Watch out for</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>CLOT Superstar (Tan)</td><td class="s" data-label="Score">9.2</td><td data-label="Type">Sneaker</td><td data-label="Why">Colourway outlives the release; zero styling risk</td><td data-label="Watch">Least loud piece</td></tr>
+                        <tr><td>CLOT Superstar (Orange, FW26)</td><td class="s" data-label="Score">9.0</td><td data-label="Type">Sneaker</td><td data-label="Why">Best-executed loud colourway</td><td data-label="Watch">Dates fastest</td></tr>
+                        <tr><td>CLOT Gazelle (Linen Khaki / Blue)</td><td class="s" data-label="Score">8.8</td><td data-label="Type">Sneaker</td><td data-label="Why">Only calm silhouette; works with tailoring</td><td data-label="Watch">Least distinctive</td></tr>
+                        <tr><td>CLOT x BAPE&reg; Superstar (White)</td><td class="s" data-label="Score">8.6</td><td data-label="Type">Collab</td><td data-label="Why">White reads neutral as well as loud</td><td data-label="Watch">Likely to sell out</td></tr>
+                        <tr><td>CLOT Track Top (Black)</td><td class="s" data-label="Score">8.4</td><td data-label="Type">Apparel</td><td data-label="Why">Makes the footwear look intentional</td><td data-label="Watch">Retro-athletic</td></tr>
+                        <tr><td>CLOT FC Flower T-Shirt (Black)</td><td class="s" data-label="Score">8.3</td><td data-label="Type">Tee</td><td data-label="Why">Most wearable object in the store</td><td data-label="Watch">Tees rotate fast</td></tr>
+                        <tr><td>CLOT FC T-Shirt (White)</td><td class="s" data-label="Score">8.2</td><td data-label="Type">Tee</td><td data-label="Why">Clean summer counterpart</td><td data-label="Watch">Shortest life</td></tr>
+                        <tr><td>CLOT Patchwork Superstar (Multi)</td><td class="s" data-label="Score">8.1</td><td data-label="Type">Collab</td><td data-label="Why">Most designed object here</td><td data-label="Watch">Needs a quiet outfit</td></tr>
+                        <tr><td>CLOT Graphic Tee 2026 series</td><td class="s" data-label="Score">8.0</td><td data-label="Type">Tee</td><td data-label="Why">Cheapest way in; widest choice</td><td data-label="Watch">Group average</td></tr>
+                        <tr><td>CLOT Dragon T-Shirt (Pink)</td><td class="s" data-label="Score">7.9</td><td data-label="Type">Tee</td><td data-label="Why">Boldest graphic of the three</td><td data-label="Watch">Pink is a decision</td></tr>
+                        <tr><td>CLOT Qi Flow (Black, SS26)</td><td class="s" data-label="Score">7.8</td><td data-label="Type">Sneaker</td><td data-label="Why">Most personality, most specific</td><td data-label="Watch">Wrong first buy</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>TWO RULES THAT COST PEOPLE MONEY</h2>
+            <div class="h2-rule"></div>
+            <p><strong>Free shipping excludes the collaboration pieces.</strong> Hong Kong orders clear the threshold at HK$800, but the terms exclude sale, collaboration and special items &mdash; and most of this line-up is a collaboration. The US threshold is US$300. If your basket is one pair of CLOT sneakers and nothing else, assume shipping is on you.</p>
+            <p><strong>The discount badge is not a countdown.</strong> The 11.11 sale runs badges from roughly -9% to -65%, and that spread is the useful part: deep cuts sit on mainline and slow stock, while collaboration pieces typically show a single-digit markdown. Buy the collab colourway when you see it in your size, and wait on the mainline goods.</p>
+
+            <div class="callout">
+                <span class="callout-label">The stock label is part of the review</span>
+                <p>Several pieces carry a <em>LIMITED STOCK</em> marker, which is why availability is weighted at 20%. A 9.2 you cannot buy in your size is worth less than an 8.4 you can wear.</p>
+            </div>
+
+            <h2>WHAT TO BUY FIRST</h2>
+            <div class="h2-rule"></div>
+            <p>The order is deliberately boring: neutral sneaker, the layer that makes it an outfit, then the tee. Leave the loud editions until you know the line fits.</p>
+
+            <div class="pc-grid">
+                <div class="pc buy">
+                    <h4>BUY, IN THIS ORDER</h4>
+                    <ul>
+                        <li>1. Superstar in Tan, 9.2 &mdash; the one that stays in rotation</li>
+                        <li>2. Track Top in Black, 8.4 &mdash; turns the sneaker into an outfit</li>
+                        <li>3. FC Flower T-Shirt, 8.3 &mdash; cheapest piece that reads CLOT</li>
+                        <li>4. Gazelle, 8.8 &mdash; if you want one quiet sneaker instead</li>
+                    </ul>
+                    <a class="pc-link" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8308tRwJ5ch7kyl7WCiOIKmBlIVyLpRAEIjhxBKuecS2JDKt1G9U3F4sdtqpJFbFbW1_bJcD2RcM0eq56ifg4n43aZ68NUQ9lJdB6XQ_c_c&new=https%3A%2F%2Fjuicestore.com%2F" rel="sponsored nofollow noopener">See the Superstar colourways and stock</a>
+                </div>
+                <div class="pc skip">
+                    <h4>BUY LAST, OR NOT AT ALL</h4>
+                    <ul>
+                        <li>Qi Flow, 7.8 &mdash; wrong first purchase, right fifth</li>
+                        <li>Patchwork Superstar, 8.1 &mdash; needs a quiet wardrobe</li>
+                        <li>Dragon Tee in Pink, 7.9 &mdash; test the line cheaply first</li>
+                        <li>Anything unavailable in your size &mdash; a score you cannot wear is zero</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="verdict">
+                <h3>THE VERDICT</h3>
+                <div class="v-score">8.6 / 10</div>
+                <p>This is a strong line-up with a clear centre of gravity: the Superstar in Tan, the Track Top and the black graphic tee do more for a wardrobe than the two loudest editions. The Gazelle earns 8.8 by being the only calm piece in a very loud release.</p>
+                <p>The Qi Flow and the Patchwork Superstar are not bad products &mdash; they are the wrong first CLOT purchase. Start neutral, add the black layer, then buy the loud thing once you know the line fits.</p>
+            </div>
+
+            <div class="cta-strip">
+                <h3>SHOP THE CLOT LINE-UP</h3>
+                <p>Superstar in Tan and Orange, the BAPE and Patchwork editions, Gazelle, Track Top, Qi Flow and the graphic tee tier &mdash; live pricing and stock on the store.</p>
+                <a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8308tRwJ5ch7kyl7WCiOIKmBlIVyLpRAEIjhxBKuecS2JDKt1G9U3F4sdtqpJFbFbW1_bJcD2RcM0eq56ifg4n43aZ68NUQ9lJdB6XQ_c_c&new=https%3A%2F%2Fjuicestore.com%2F" rel="sponsored nofollow noopener">See Current Prices at Juicestore</a>
+            </div>
+
+            <p style="font-size:13px;color:#9E9690;">Stock, sale terms and shipping thresholds were checked against juicestore.com at publication; the store's live pricing is the only figure worth quoting. Some links on this page are affiliate links; VantagePicks may earn a commission at no extra cost to you. Scores are editorial judgement, not wear-test results.</p>
+        </main>
+
+        <aside>
+            <div class="sticky">
+                <div class="side-box">
+                    <h4>THE SHORT VERSION</h4>
+                    <div class="sub">Our buy order, scored</div>
+                    <ul class="side-list">
+                        <li><span>1. Superstar (Tan)</span><b>9.2</b></li>
+                        <li><span>2. Superstar (Orange)</span><b>9.0</b></li>
+                        <li><span>3. Gazelle</span><b>8.8</b></li>
+                        <li><span>4. Track Top (Black)</span><b>8.4</b></li>
+                        <li><span>Last: Qi Flow</span><b>7.8</b></li>
+                    </ul>
+                    <a class="side-link" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8308tRwJ5ch7kyl7WCiOIKmBlIVyLpRAEIjhxBKuecS2JDKt1G9U3F4sdtqpJFbFbW1_bJcD2RcM0eq56ifg4n43aZ68NUQ9lJdB6XQ_c_c&new=https%3A%2F%2Fjuicestore.com%2F" rel="sponsored nofollow noopener">Check stock and prices</a>
+                </div>
+                <div class="side-box">
+                    <h4>AT A GLANCE</h4>
+                    <div class="sub">The numbers behind the score</div>
+                    <ul class="side-list">
+                        <li><span>Pieces scored</span><b>11</b></li>
+                        <li><span>Superstar editions</span><b>4</b></li>
+                        <li><span>Sale badge range</span><b>-9% to -65%</b></li>
+                        <li><span>US free shipping over</span><b>US$300</b></li>
+                        <li><span>HK free shipping over</span><b>HK$800</b></li>
+                    </ul>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

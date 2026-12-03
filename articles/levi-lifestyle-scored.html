@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Levi's denim: decide the fit before the country | VantagePicks</title>
+    <meta name="description" content="Levi's opens on a location chooser, not a shop. How to land on the right storefront, then judge rise, leg opening and inseam so the jeans fit on the first try.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Fashion &middot; Levi</span>
+                <h1>LEVI'S DENIM: DECIDE THE FIT BEFORE THE COUNTRY</h1>
+                <p class="dek">The first screen on levi.com does not show a single pair of jeans. It asks where you are. Five regions sit at the top, from Africa & Middle East to North America, and behind each one is a list of countries, each with its own currency, sizing convention and language. Skipping that step is the most common way to end up reading a size chart that was never meant for you, so it is worth thirty seconds before you look at denim.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 13 August 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>Why the location screen matters more than the landing page</h2>
+        <p>The chooser is a real fork, not decoration. Some countries are handed two, three or even four language storefronts: Switzerland lists English, French, German and Italian, Belgium lists English, French and Dutch, Canada lists English and French. Others resolve to a single regional store. That matters because a size label, a hemming service and a return address all follow the storefront you picked, not the language you read. Choose the country you will actually receive the parcel in, then the language you prefer, and only then start filtering.</p>
+        <h2>Four numbers decide whether a pair fits</h2>
+        <p>Denim is sold on waist and inseam, but those two numbers explain perhaps half of how a jean feels. The rest lives in the rise (crotch seam to waistband), the thigh measurement, the knee and the leg opening. A 32 waist in a straight leg and a 32 waist in a tapered leg are different trousers. Read the four numbers as a set: rise tells you where the waistband sits, thigh tells you whether you can sit down, knee and leg opening tell you what shoe the jean will accept. Ignoring the last two is why so many pairs look wrong with the boots people actually own.</p>
+        <table class="scores">
+            <thead><tr><th>Fit family</th><th>Rise</th><th>Through the leg</th><th>Works with</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Straight</td><td>Mid, sits near the navel</td><td>Even from thigh to hem</td><td>Boots, loafers, trainers</td></tr>
+            <tr>
+            <td>Slim</td><td>Mid to low</td><td>Close but not tight</td><td>Slim trainers, Chelsea boots</td></tr>
+            <tr>
+            <td>Tapered</td><td>Mid</td><td>Roomy thigh, narrow hem</td><td>Chunky trainers, work boots</td></tr>
+            <tr>
+            <td>Relaxed or wide</td><td>Mid to high</td><td>Loose throughout</td><td>Flat shoes, heavy boots</td></tr>
+            <tr>
+            <td>Bootcut</td><td>Mid</td><td>Slight flare below the knee</td><td>Stacked heels, riding boots</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=366cjf3X1EU7hE4FszZuKzKM1YtEKm6kTOSn0nMq_bD_bDCXO3_bwLjsgBnB9ktkIajBDbw_bxCK4QVNlR1ozS5xxhyq7sXoUHgfUQfVSA_c_c&new=https%3A%2F%2Fwww.levi.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Levi</a>.</p>
+        <h2>Rigid, rinsed or washed changes the size you need</h2>
+        <p>The finish on the fabric is a sizing decision disguised as a colour decision. Rigid denim is unwashed, has not been pre-shrunk to the same degree, and will tighten after the first wash and then relax again where you sit and bend. Washed denim has already been through that cycle, so what you try on is close to what you keep. If you buy rigid, take your honest waist and expect a stiff first week; buying a size down to force the shrink is how people end up with a pair that never stops being uncomfortable. If you want zero surprises, choose a washed finish.</p>
+        <h2>Inseam: the number people guess and should not</h2>
+        <p>Inseam is the one measurement you can settle at home in two minutes, and getting it right removes the biggest reason to return a parcel. Measure the inside leg of a pair you already wear, from crotch seam to hem, on a flat surface, and compare that with the chart rather than with your height. The same height produces wildly different inseams because torso and leg length vary. If you are between two lengths and cannot hem, take the longer one: a cuff looks intentional, a high-water hem does not.</p>
+        <p>A short list that keeps the decision honest:</p>
+        <ul>
+            <li>Measure a pair you already like, flat, and write down rise, thigh, knee and inseam.</li>
+            <li>Sit, squat and climb a stair in the fitting room, because standing still hides a tight thigh.</li>
+            <li>Check the leg opening against your bulkiest shoes rather than your slimmest ones.</li>
+            <li>Decide rigid versus washed before you pick a size, not after the first wash.</li>
+            <li>Confirm the country storefront and currency before checkout, so returns go where you are.</li>
+        </ul>
+        <h2>What is worth skipping</h2>
+        <p>Three purchases tend to disappoint. The first is a super-low rise bought for a trend and worn for a season. The second is heavy distressing, which limits the jean to weekends and shortens its life, since the fabric is already broken. The third is sizing down in a stretch fabric in the hope that it moulds: it does mould, and then it sags. If this is your first pair from the site, spend the money on a mid-rise straight or tapered in a washed finish, in a dark indigo or a clean black, and let that be the pair you judge the fit against later.</p>
+        <h2>Care is part of the fit</h2>
+        <p>Wash cold, inside out, with the leg twisted back into shape, and sparingly. Rigid and dark denim will bleed for the first few washes, so keep it away from pale upholstery and white trainers. Skip the dryer: heat is what shrinks a hem you have already accepted and fades the indigo unevenly. Hang the pair to dry, and press the waistband and hems flat while slightly damp. Done this way, a straight leg keeps its measurement for years, which is the real argument for paying once rather than three times.</p>
+        <blockquote><p>Waist and inseam get you into the right pair. Rise, thigh and leg opening decide whether you wear it.</p></blockquote>
+        <h2>A buying order that works</h2>
+        <p>Pick the country and language first, so prices, sizes and returns are local. Then choose the fit family from the table, then the finish, then the length. Only at that point look at colour and detail, because those are the parts you can change without changing the fit. If a pair is between sizes, trust the thigh measurement over the waist number, and remember that a hem can be shortened but a tight thigh cannot be let out.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=366cjf3X1EU7hE4FszZuKzKM1YtEKm6kTOSn0nMq_bD_bDCXO3_bwLjsgBnB9ktkIajBDbw_bxCK4QVNlR1ozS5xxhyq7sXoUHgfUQfVSA_c_c&new=https%3A%2F%2Fwww.levi.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Levi's denim</a></p>
+        </div>
+        <p>The site asks for a location before anything else for a reason: everything downstream depends on it. Answer that, take your own four measurements, decide rigid or washed, and buy one good straight or tapered pair before experimenting. Sizes on this page follow the storefront you selected, so treat the label as local and the measurements as universal.</p>
+        <p style="font-size:13px;color:#888;">Levi 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=366cjf3X1EU7hE4FszZuKzKM1YtEKm6kTOSn0nMq_bD_bDCXO3_bwLjsgBnB9ktkIajBDbw_bxCK4QVNlR1ozS5xxhyq7sXoUHgfUQfVSA_c_c&new=https%3A%2F%2Fwww.levi.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

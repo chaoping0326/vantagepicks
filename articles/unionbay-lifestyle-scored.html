@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unionbay: Six Pieces That Actually Work Together | VantagePicks</title>
+    <meta name="description" content="Unionbay's denim, cargo and knitwear run from $48 to $69. Which six pieces cover a week, which cargo pant to pick, and what the free-shipping code is worth.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Lifestyle &middot; Unionbay</span>
+                <h1>UNIONBAY: SIX PIECES THAT ACTUALLY WORK TOGETHER</h1>
+                <p class="dek">Unionbay's page is organised as a gift guide — ideas for her, ideas for him, a wall of customer photos — but the range underneath is a small, coherent wardrobe: denim, cargo, knitwear and two pairs of shoes, priced between $48 and $69. That narrowness is the useful part. You can build a week of outfits from six of these pieces without buying anything that only works once, and the money you save by not buying the seventh piece is worth more than the shipping code. Prices sit in a narrow band, so almost every decision here is about fit and pairing rather than about budget.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 29 May 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>Start With the Bottoms, Not the Jacket</h2>
+        <p>The instinct is to buy the Jovi Denim Bomber Jacket at $68 first because it is the most photographed thing on the page. Resist it for one order. The bottoms set the register of everything else: the Cruz Wide Leg Utility Camo Pant at $64 and the Haidee Wide Leg Stretch Corduroy Pant at $60 are both wide, both statement, and both want a fitted top; the Miller Stretch Waist Cargo Pants at $58 and the Mccoy Pull-On Stretch Camo Cargo Pant at $56 are relaxed and forgiving and will take a bulky knit. Pick the silhouette you will actually wear on a Tuesday, then build up. A bottom you love gets worn weekly and pays for itself; a bottom bought for one outfit is a $60 mistake with a photo attached.</p>
+        <h2>The Six-Piece Core</h2>
+        <table class="scores">
+            <thead><tr><th>Piece</th><th>Price</th><th>Job in a small wardrobe</th><th>Buy it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Jovi Denim Bomber Jacket</td><td>$68.00</td><td>The outer layer that finishes an outfit</td><td>You own plain tops already</td></tr>
+            <tr>
+            <td>Basie Boatneck Top</td><td>$54.00</td><td>The fitted top that wide bottoms need</td><td>You bought the wide-leg pants</td></tr>
+            <tr>
+            <td>Donovan Rugby Long Sleeve Shirt</td><td>$48.00</td><td>The shirt that works over a tee</td><td>You want one layer with pattern</td></tr>
+            <tr>
+            <td>Belleville Stripe Short Sleeve Sweater</td><td>$50.00</td><td>The warm-weather knit</td><td>Your summers are long</td></tr>
+            <tr>
+            <td>Haidee Wide Leg Stretch Corduroy Pant</td><td>$60.00</td><td>The soft alternative to denim</td><td>You want one non-jean bottom</td></tr>
+            <tr>
+            <td>Cruz Wide Leg Utility Camo Pant</td><td>$64.00</td><td>The statement bottom</td><td>You will wear it weekly, not monthly</td></tr>
+            <tr>
+            <td>Miller Stretch Waist Cargo Pants</td><td>$58.00</td><td>The everyday bottom</td><td>Comfort beats silhouette for you</td></tr>
+            <tr>
+            <td>Mccoy Pull-On Stretch Camo Cargo Pant</td><td>$56.00</td><td>The easy camo option</td><td>You want the print without the structure</td></tr>
+            <tr>
+            <td>Survivor Cargo Pants for Men</td><td>$58.00</td><td>The men's utility bottom</td><td>You need pockets that hold things</td></tr>
+            <tr>
+            <td>Dax Colorblock Sherpa Vest</td><td>$60.00</td><td>Mid-layer for cold rooms</td><td>You already have a jacket</td></tr>
+            <tr>
+            <td>Frost Quarter-Zip Microfleece</td><td>$48.00</td><td>The cheapest useful layer</td><td>You want one purchase under $50</td></tr>
+            <tr>
+            <td>Mack Marled Henley Hoodie</td><td>$56.00</td><td>The hoodie that is not a hoodie</td><td>Your office allows knitwear only</td></tr>
+            <tr>
+            <td>Snoh Cozy Loafer</td><td>$69.00</td><td>The slip-on that lifts a casual outfit</td><td>You have no smart-casual shoe</td></tr>
+            <tr>
+            <td>Rosia Sneakerina Slip-On Flat</td><td>$60.00</td><td>The everyday shoe</td><td>You walk more than you sit</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1bdbcWNeGLK7XwHxBuck_b_aITdanedkc_ay6qNyd6JpVEjhgr3eZ1QSXWXjrtzJo6eYS1cw9iCYB7y4GtMvKh9afu3x_bFMWesr8Tfw_aA_c_c&new=https%3A%2F%2Fwww.unionbay.com" target="_blank" rel="sponsored nofollow noopener">Shop Unionbay</a>.</p>
+        <h2>Four Cargo Pants, One Decision</h2>
+        <p>This is where the range punishes indecision. There are four utility bottoms in the same family: the Cruz Wide Leg Utility Camo at $64, the Mccoy Pull-On Stretch Camo Cargo at $56, the Miller Stretch Waist Cargo at $58 and the Survivor Cargo for men at $58. Buy one. They occupy the same slot in an outfit, and the second pair will be the one that stays folded. The real question is structure: the Cruz is the tailored wide leg, the Mccoy is the pull-on, the Miller is the stretch waist, and the Survivor is the men's cut. Decide whether you want a waistband you can ignore or a leg that holds a line, and the choice is made for you. Neither answer is wrong; owning both is.</p>
+        <h2>What the Free-Shipping Code Is Worth</h2>
+        <p>The site advertises free shipping sitewide with the code HOLIDAYSHIP26. Treat that as a reason to consolidate rather than a reason to add. If you are buying two pieces anyway, one order is obviously right; the code is worth nothing if it tempts you into a third piece you would not have bought at full price. The page also shows marked-down figures in the $30 to $49 band against selected styles, so the price you see on a product page may already be reduced — check whether the code stacks on a reduced item before you count the saving twice. A single $48 quarter-zip is not worth a code that only pays out on a basket you were not going to build.</p>
+        <h2>Five Ways to Overbuy Here</h2>
+        <ul>
+            <li>Two pairs of cargo pants in the same silhouette, because they looked different in the photos.</li>
+            <li>A statement jacket before you own a top that fits under it.</li>
+            <li>Both shoes. The loafer and the sneakerina do different jobs, but not on the same day.</li>
+            <li>A second knit when a base layer and the denim jacket already cover the same weather.</li>
+            <li>A gift-guide bundle bought for yourself, which is how a $50 budget becomes $150.</li>
+        </ul>
+        <h2>How the Prices Behave</h2>
+        <p>The range is tightly banded: knits and shirts at $48 to $56, bottoms at $56 to $64, outerwear and shoes at the top. That means there is no cheap entry point and no luxury tier — a $48 quarter-zip and a $69 loafer are both mid-range purchases, and neither is a splurge. The practical consequence is that you should buy on fit rather than on discount, because a $6 difference between two cargo pants is not a saving, it is noise. The only price fact worth acting on is the shipping code, which converts a two-piece order into a better deal than two separate ones. Compare the marked-down figures carefully as well: a $41 listing next to a $68 jacket is a discount on that jacket, not a new price for the whole range.</p>
+        <blockquote><p>Six pieces that all work together beat twelve that each need a partner.</p></blockquote>
+        <h2>The Order to Place</h2>
+        <p>If you are starting from nothing, buy one bottom, one fitted top and one layer — for example the Miller cargo at $58, the Basie boatneck at $54 and the Frost quarter-zip at $48 — and stop. That is $160 and it covers most weekdays. Add the denim bomber at $68 second, once you know the bottoms suit you. Add shoes third, and only if you do not already own a plain loafer or a low sneaker. Everything else on the page is a variation on a slot you have already filled, and the customer-photo feed is a good place to check how a piece sits on a real body before you spend $64 on it. If you shop the gift guides for yourself, keep the same order: one bottom, one top, one layer, and let the accessories wait for a second order.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1bdbcWNeGLK7XwHxBuck_b_aITdanedkc_ay6qNyd6JpVEjhgr3eZ1QSXWXjrtzJo6eYS1cw9iCYB7y4GtMvKh9afu3x_bFMWesr8Tfw_aA_c_c&new=https%3A%2F%2Fwww.unionbay.com" target="_blank" rel="sponsored nofollow noopener">Shop Unionbay</a></p>
+        </div>
+        <p>Prices and the shipping code are shown on the site and change with the season, so confirm the current figure before you check out.</p>
+        <p style="font-size:13px;color:#888;">Unionbay 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1bdbcWNeGLK7XwHxBuck_b_aITdanedkc_ay6qNyd6JpVEjhgr3eZ1QSXWXjrtzJo6eYS1cw9iCYB7y4GtMvKh9afu3x_bFMWesr8Tfw_aA_c_c&new=https%3A%2F%2Fwww.unionbay.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kobo 五款電子書閱讀器怎麼挑：價格階梯、彩色螢幕溢價與每日特價的實際算法與順序 | VantagePicks</title>
+    <meta name="description" content="Kobo 五款閱讀器從 $159.99 到 $269.99，最便宜的那台並不是最小的一台。這篇先把價格讀成功能階梯，算清楚彩色螢幕多付的 100 美元值不值得，再用每日特價、每月書單與預購榜的實際數字排出設備與書的購買順序，最後列出三件可以跳過的事。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Books &middot; Kobo</span>
+                <h1>KOBO 五款電子書閱讀器怎麼挑：價格階梯、彩色螢幕溢價與每日特價的實際算法與順序</h1>
+                <p class="dek">Kobo 把五款電子書閱讀器擺在 $159.99 到 $269.99 之間，但這條價格線不是按螢幕尺寸排下來的。最便宜的 Kobo Sage 是 $159.99，比它貴 20 美元的 Kobo Clara BW 是 $179.99；兩款彩色機 Kobo Libra Colour 與 Kobo Clara Colour 同為 $259.99；Kobo Elipsa 2E 以 $269.99 收在最高處。先把這五個數字讀成<strong>功能階梯</strong>而不是尺寸階梯，選購就會簡單得多。</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 1 November 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>五款機器，按價格排成一列</h2>
+        <table class="scores">
+            <thead><tr><th>機型</th><th>價格</th><th>在階梯上的位置</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Kobo Sage</td><td>$159.99</td><td>最便宜的入口，卻不是最小的一台</td></tr>
+            <tr>
+            <td>Kobo Clara BW</td><td>$179.99</td><td>黑白螢幕，價格反而壓在 Sage 之上</td></tr>
+            <tr>
+            <td>Kobo Libra Colour</td><td>$259.99</td><td>彩色溢價的第一種機身</td></tr>
+            <tr>
+            <td>Kobo Clara Colour</td><td>$259.99</td><td>同一個彩色溢價，另一種機身</td></tr>
+            <tr>
+            <td>Kobo Elipsa 2E</td><td>$269.99</td><td>階梯頂端，也是最大的一步</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3d98zKd_ae_alGaKfmSc_bm_a8VmnAkEtLkhDiKH_a7evvdzAZPVcfA9aHDny9FfTJkTwDAagCGWAsmJqdaA1UuI5MJq8w5VaY_b_aotYWrVA_c_c&new=https%3A%2F%2Fkobo.com" target="_blank" rel="sponsored nofollow noopener">Shop Kobo</a>.</p>
+        <h2>折角才是整條價格線的重點</h2>
+        <p>貴的排在便宜的上面很正常；便宜的排在「名字聽起來更小、更基本」的機型下面，才是需要解釋的地方。Clara BW 的價格高於 Sage，所以拉開這兩台的並不是年份、尺寸，也不是黑白螢幕本身。下單前把兩個產品頁並排開著，找出那 20 美元究竟買到什麼，它一定寫在規格表裡，只是價格標籤不會主動告訴你。憑印象選機的人，最後通常買到不對的那一台。</p>
+        <h2>兩台同為 $259.99，比的是機身不是規格</h2>
+        <p>Libra Colour 與 Clara Colour 完全同價，這代表這個比較不是預算問題，而是手持方式的問題。同價的兩件商品，唯一誠實的參考是規格表；彩色螢幕在這裡沒有鑑別力，因為兩台都有。先問自己是要單手托著讀，還是要能立在桌上讀，再去對照頁面上的尺寸與按鍵配置。同價位的差異通常發生在物理層面，而不是技術層面。</p>
+        <h2>彩色多付的 100 美元買到什麼</h2>
+        <p>兩款彩色機比最便宜的 Sage 貴 100 美元，而這 100 美元只在特定內容上回本：漫畫、圖文書、食譜，以及會用螢光筆標註的筆記。讀純文字小說時，彩色螢幕不會讓字更好讀。如果你的閱讀有九成是文字，真正值得比較的其實是 $159.99 的 Sage 與 $179.99 的 Clara BW，彩色那一階的錢會一直躺在那裡，直到你買下第一本圖文書為止。</p>
+        <h2>每日特價怎麼算才不算白花</h2>
+        <p>書櫃的折扣比機器本身更值得研究。Daily eBook Deal 把舊價與新價並排顯示，目前的降幅大致落在 $2.99 與 $1.99 這兩個價位：$5.99、$21.99、$16.99、$13.99、$12.99 與 $10.99 的書都出現 $2.99 的價格，另有兩本降到 $1.99（一本原價 $12.99，一本原價 $10.99）。Best eBooks of the Month 約 $11.99，New &amp; Hot Audiobooks 約 $12.39，另有一區把有聲書壓在 $12.99 以下。連續三年，用特價買書與用定價買書的差額，會比最貴與最便宜閱讀器之間的差額更大。</p>
+        <h2>榜單、預購與得獎專區才是編輯判斷</h2>
+        <p>每日特價是促銷版位，不是推薦：書會輪替，舊價印在新價旁邊，折扣本身就是那個版位存在的理由。它適合用來買你本來就想買的書，不適合用來發現新書。真正放進編輯判斷的是那幾個書櫃——Best of the Month、Popular eBook pre-orders、The 2026 Booker Prize Winner，以及 Native American Heritage Month 這類主題選書。預購清單是採購團隊對未來半年的下注，得獎專區則是已經兌現的下注，兩者都比倒數計時值得花時間。</p>
+        <h2>先決定書從哪裡買，再決定買哪一台</h2>
+        <p>有一條順序能省下最多錢：先確認你的書要從哪個書庫買，再挑硬體。閱讀器好不好用，取決於它背後的書庫，而鎖定發生在帳號，不在機器。如果你已經在手機上用 Kobo 的 App 讀書，換硬體只是把同一個書庫搬到更大的螢幕；如果是全新開始，先買讀起來最舒服的那台入門機，把差額留給前十本書，那筆錢的報酬率高得多。</p>
+        <h2>該跳過的四件事</h2>
+        <ul>
+            <li>躺在床上單手讀的人可以跳過 Elipsa 2E，它是最貴的答案，但回答的不一定是你問的問題。</li>
+            <li>只讀文字的人可以跳過兩台彩色機，彩色溢價 100 美元，而文字不需要它。</li>
+            <li>第一張訂單不要加配件，保護套與翻頁鍵留到你確定自己怎麼拿機器之後再說。</li>
+            <li>預購書櫃留到第二個月再打開，那時你已經知道自己一個月讀幾本。</li>
+        </ul>
+        <blockquote><p>閱讀器是便宜的那一半，書庫才是你沒注意到已經訂閱下去的那一半。</p></blockquote>
+        <h2>一台合理的入門組合</h2>
+        <p>實際做法是這樣：先鎖定 $159.99 的 Sage 或 $179.99 的 Clara BW，除非你明確知道自己需要彩色或筆記功能；把彩色那一階省下的 100 美元換成十本特價書；配件留到第二張訂單，等你確定自己需不需要保護套與實體按鍵。Exclusively from Kobo 與主題選書可以當成第二個月的探索區，那時你抓得準自己的閱讀速度，也才知道哪些折扣是真的為你而設。</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3d98zKd_ae_alGaKfmSc_bm_a8VmnAkEtLkhDiKH_a7evvdzAZPVcfA9aHDny9FfTJkTwDAagCGWAsmJqdaA1UuI5MJq8w5VaY_b_aotYWrVA_c_c&new=https%3A%2F%2Fkobo.com" target="_blank" rel="sponsored nofollow noopener">前往選購</a></p>
+        </div>
+        <p>以上機型價格與書價皆為撰寫當下頁面所示；閱讀器定價與每日特價變動頻繁，下單前請以商品頁的最新標示為準。</p>
+        <p style="font-size:13px;color:#888;">Kobo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3d98zKd_ae_alGaKfmSc_bm_a8VmnAkEtLkhDiKH_a7evvdzAZPVcfA9aHDny9FfTJkTwDAagCGWAsmJqdaA1UuI5MJq8w5VaY_b_aotYWrVA_c_c&new=https%3A%2F%2Fkobo.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DYU e-bikes: folding, mini or all-terrain? | VantagePicks</title>
+    <meta name="description" content="DYU lists seven e-bikes from €250 to €899. How to choose between a 14-inch folder, a 20-inch folder and the all-terrain M20, and what the page leaves out.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Cycling &middot; Dyucycle</span>
+                <h1>DYU E-BIKES: FOLDING, MINI OR ALL-TERRAIN?</h1>
+                <p class="dek">DYU’s homepage opens with a Black Friday banner and a wall of numbers: €500 OFF here, €250 OFF there, “Buy 2 E-bikes, Save 10% Off”. Behind the discount theatre sits a seven-model range that runs from a 14-inch folder to an all-terrain long-range bike, and the spread between the cheapest and dearest figure on the page is wide enough that picking by price alone will land you on the wrong machine. The useful first move is not to compare prices at all — it is to decide what the bike has to survive: a flight of stairs, a train carriage, a gravel path, or a 20-kilometre round trip.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 18 October 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>Three questions that eliminate most of the range</h2>
+        <p>Question one is storage. If the bike lives in a hallway, a lift or the back of a small car, a folder is not a preference but a requirement, and that narrows the field to the D3S and the T1. Question two is the door it has to pass through and the step it has to be carried up — weight and folded bulk matter more than frame style, and neither is answered by a homepage badge. Question three is the surface: smooth tarmac to a station, or broken paths and hills on a long ride. Answer those three honestly and the seven models collapse to two or three, at which point the price pairs on the page become readable instead of confusing.</p>
+        <h2>Fourteen inches or twenty: the folding decision</h2>
+        <p>The D3S is the 14-inch mini folder at €499, and the T1 is the 20-inch foldable at €699. The 20-inch bike is the better ride on distance and rough ground because the larger wheel rolls over imperfections instead of transmitting them; the 14-inch bike is the better multimodal commuter because it packs smaller and can be wheeled into a building without a scene. That €200 gap is not a quality gap, it is a use-case gap, and it is the single most common place to overspend: buying the 20-inch on the assumption that bigger is better, then folding it twice a week onto a crowded train that the smaller bike would have suited.</p>
+        <table class="scores">
+            <thead><tr><th>Model</th><th>Format</th><th>Figures on the page</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>M20 All-Terrain Long-Range</td><td>Full-size, all-terrain</td><td>€500 listed; brown shown at €899 against €1,399</td></tr>
+            <tr>
+            <td>D3S 14 Inch Mini Folding</td><td>14-inch folding</td><td>€499 listed; €250 also shown in the deal block</td></tr>
+            <tr>
+            <td>T1 20 Inch Foldable</td><td>20-inch folding</td><td>€699 against €949</td></tr>
+            <tr>
+            <td>SP1</td><td>E-bike</td><td>€600</td></tr>
+            <tr>
+            <td>C6</td><td>E-bike</td><td>€370</td></tr>
+            <tr>
+            <td>C9</td><td>E-bike</td><td>€500</td></tr>
+            <tr>
+            <td>UX-BMX</td><td>BMX-style</td><td>€450</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=cdc8L2XR2yTD4HGDU8j_aX_a8XuW9viOqdBcjrrMryl9aPeNUkbXDrqapK_bVG_bVB9G0juAJLR7p7k7D0KgXM9pGm15vCWwmFZWVXwTeg_c_c&new=https%3A%2F%2Fdyucycle.com" target="_blank" rel="sponsored nofollow noopener">Shop Dyucycle</a>.</p>
+        <h2>What the price pairs are really telling you</h2>
+        <p>Some models are shown twice on the page, once at a current price and once against a crossed-out one: the brown M20 at €899 against €1,399, the T1 at €699 against €949. Those pairs are the only places where the homepage states a reference price, which makes them the honest part of the page. Elsewhere the numbers are thinner — the D3S appears at both €499 and €250, and the C-series figures of €370, €450, €500 and €600 appear without a crossed-out comparison. When a model shows two prices, treat the higher one as the reference and the lower one as the offer, and confirm which applies on the product page before you build a basket around it.</p>
+        <h2>Where the M20 earns its place</h2>
+        <p>The M20 is the only model the page calls all-terrain <em>and</em> long-range in the same name, and it is the one to consider if the bike is replacing car trips rather than topping up a train journey. Prices for it appear at €500 and, for the brown version, at €899 against €1,399 — a spread wide enough that you should check which variant and which battery the figure refers to before comparing it with anything else. If your ride is mostly flat tarmac under five kilometres, the M20 is more bike than the job needs; if it involves hills, gravel or a weekly long errand, the cheaper folders are the ones that will disappoint.</p>
+        <h2>Two bikes, ten per cent, three instalments</h2>
+        <p>Two offers sit on top of the model prices. “Buy 2 E-bikes, Save 10% Off” is a straightforward pair discount: two T1s at €699 come to €1,398, and 10% takes that to about €1,258 — a saving of roughly €140, which is real money but only if the second bike has a rider. The other is the Klarna line shown against the discounted M20 and T1: three interest-free instalments, which turns €699 into about €233 a month and €899 into about €300. Read together, the pair discount is the one that requires a second person to want a bike, while the instalments simply move the same total across three months.</p>
+        <h2>Five checks before you commit</h2>
+        <ul>
+            <li>Measure the folded footprint against the space it will actually live in, not the space you wish you had.</li>
+            <li>Check the weight — you will lift it more often than you expect, especially on stairs and platforms.</li>
+            <li>Confirm which battery and which variant each price refers to; the M20 alone shows two very different figures.</li>
+            <li>Decide whether the second bike in the pair offer has a rider before the discount pulls you into buying one.</li>
+            <li>Look at the service page and the blog, which the homepage links under “Great Bikes, Even Better Service” — spares and support outlast the discount.</li>
+        </ul>
+        <blockquote><p>A folder you can carry beats a bigger bike you leave at home, whatever the crossed-out price says.</p></blockquote>
+        <h2>What the homepage will not answer</h2>
+        <p>Three things decide whether an e-bike gets used, and none of them appear on a homepage grid: the real range on your terrain, the availability of a replacement battery in two years, and whether the local rules where you ride treat a bike of that power as a bicycle. DYU leans on social proof instead — “Thousands shipped”, “Recommended by celebrities” — which tells you the brand sells widely but nothing about your commute. The blog section is the better place to look for range and setup detail, and the product page is where motor, battery and folded dimensions should be confirmed.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=cdc8L2XR2yTD4HGDU8j_aX_a8XuW9viOqdBcjrrMryl9aPeNUkbXDrqapK_bVG_bVB9G0juAJLR7p7k7D0KgXM9pGm15vCWwmFZWVXwTeg_c_c&new=https%3A%2F%2Fdyucycle.com" target="_blank" rel="sponsored nofollow noopener">Shop DYU e-bikes</a></p>
+        </div>
+        <p>The shortest route through the range: a train-and-desk commute points at the 14-inch D3S, a mixed path-and-road ride with stairs at both ends points at the T1, and a car-replacing weekly errand points at the M20. Take the pair discount only when the second rider already exists, and check the variant behind each price before you pay.</p>
+        <p style="font-size:13px;color:#888;">Dyucycle 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=cdc8L2XR2yTD4HGDU8j_aX_a8XuW9viOqdBcjrrMryl9aPeNUkbXDrqapK_bVG_bVB9G0juAJLR7p7k7D0KgXM9pGm15vCWwmFZWVXwTeg_c_c&new=https%3A%2F%2Fdyucycle.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

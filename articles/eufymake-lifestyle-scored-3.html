@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The eufyMake E1 bundle, audited line by line | VantagePicks</title>
+    <meta name="description" content="A bundle only saves money on items you would have bought anyway. How to audit an eufyMake E1 package against the inks, filter, mats and accessories it contains.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Lifestyle &middot; Eufymake</span>
+                <h1>THE EUFYMAKE E1 BUNDLE, AUDITED LINE BY LINE</h1>
+                <p class="dek">A bundle discount is not a discount until you check what it contains. The eufyMake BFCM sale advertises up to $2,590 off the UV printer, 20% off all accessories, $9.90 lightning deals and bundle pricing on the E1, and a cart assembled from those four offers can be excellent or quietly expensive. The difference is whether every line item in the bundle is something the printer actually needs in its first month.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 4 October 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>What a bundle is actually made of</h2>
+        <p>Strip away the presentation and an E1 package is a combination of four kinds of thing: the printer, the ink and material that make it usable, the consumables that keep prints flat and clean, and the optional attachments that extend it to new objects. The first two are the product. The third is a running cost. The fourth is a business decision. Bundles usually mix all four, which is precisely why they need auditing.</p>
+        <h2>The four items that are never optional</h2>
+        <p>Ink, at least one material family, the air filter and a pack of adhesive mats. The filter is $28 from $34.99 and the mini adhesive mat 10-pack is $24 from $29.99, which together come to less than the price of a single mid-range accessory and yet decide whether the printer can be used indoors and whether small blanks stay flat. If a bundle does not include them, add them. If it does include them, that part of the bundle is genuinely worth the money.</p>
+        <table class="scores">
+            <thead><tr><th>Line item</th><th>Price as listed</th><th>Buy now?</th><th>Reason</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>eufyMake E1 printer</td><td>From $1,799 during BFCM</td><td>Yes</td><td>Nothing works without it, and the sale is the cheapest moment in the cycle.</td></tr>
+            <tr>
+            <td>UV printing inks</td><td>Priced on the inks page</td><td>Yes</td><td>A printer with no ink is a box. Buy the smallest configuration that covers your first material.</td></tr>
+            <tr>
+            <td>Air filter</td><td>$28, from $34.99</td><td>Yes</td><td>Decides whether the machine can live indoors. Cheapest insurance in the cart.</td></tr>
+            <tr>
+            <td>Mini adhesive mat 10-pack</td><td>$24, from $29.99</td><td>Yes</td><td>A consumable, not an accessory. Reorder before you run out mid-project.</td></tr>
+            <tr>
+            <td>Rotary printing attachment</td><td>$320, from $399.99</td><td>Only for cylinders</td><td>Worth it the week a customer asks for a tumbler, not before.</td></tr>
+            <tr>
+            <td>UV DTF laminating machine</td><td>$320, from $399.99</td><td>Only for transfers</td><td>For objects that cannot pass under the print head. A different workflow.</td></tr>
+            <tr>
+            <td>Extra ink colours</td><td>Priced per set</td><td>Later</td><td>The palette is not the constraint in month one.</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=783fPo7D2s_bxfQPYNJsmiRrhaOk_a9YOfP_b6DsTOlQM7K3eC1g4UVNTd4ZStbPiTf_bhU_b_bGVB5NbLgeKBnkkjiKcOEQNkoQMAF_bxAGg_c_c&new=https%3A%2F%2Feu.eufymake.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Eufymake</a>.</p>
+        <h2>Doing the arithmetic properly</h2>
+        <p>There are two ways to price the same cart. The bundle price is one number for a fixed list of items. The itemised route is the machine plus each accessory at 20% off during the sale. The bundle wins when it contains the filter, the mats, the ink and the material you would have bought anyway, because the discount lands on things that get used. The bundle loses when a $320 attachment is inside it that you would not otherwise have bought: a 20% discount on an unnecessary item is a 100% loss on the amount you spent on it.</p>
+        <p>A concrete comparison makes the logic visible. Take the machine at the sale price, add the filter at $28 and the mats at $24, and you have the minimum working order. Now suppose a bundle offers those plus a rotary attachment at $320. At 20% off, that attachment effectively costs $256 inside the bundle. If a curved job arrives in month two, the bundle was the better buy by a small margin. If it never arrives, the bundle cost $256 more than the order it replaced, and the mats and filter, which together cost less than a tenth of that, were never the expensive part.</p>
+        <p>The free-shipping line at $100 makes this easier rather than harder. Any order containing the printer clears it immediately, so there is no incentive to pad the cart to reach a threshold. That is rare in this kind of sale and it means the only reason to add an item is that you want it.</p>
+        <h2>The $9.90 deals are not the argument</h2>
+        <p>Lightning deals at $9.90, alongside small items at $5.99, $6.99 and $28, exist to make a cart feel rounded off. They are fine purchases and they are not a reason to change the plan. If the accessories you actually need are already in the cart, a $9.90 item is a pleasant addition. If they are not, a $9.90 item is a distraction from the $320 decision that matters more.</p>
+        <h2>What lowers the risk of starting small</h2>
+        <p>The E1 carries a 30-day money-back guarantee and a one-year warranty. Those two terms are the strongest argument for buying the machine with the minimum viable kit rather than the largest bundle: if the workflow does not fit your life, the machine can go back, and what you lose is the consumables you opened. Buying three attachments in the same order converts a reversible decision into an expensive one.</p>
+        <h2>Why bundles exist in the first place</h2>
+        <p>Bundles exist because most buyers do not know which accessory they need on day one, and a curated list removes that decision. That is a genuine service, and also a commercial one. Knowing it does not make bundles a bad idea; it makes them a default worth exactly one edit, and the edit is almost always the attachment you cannot yet justify.</p>
+        <h2>Three questions before checkout</h2>
+        <ul>
+            <li>Would I buy this line item at full price next month? If not, take it out of the bundle and buy the machine on its own.</li>
+            <li>Does the bundle include the filter and the mats, or am I about to discover them missing on day one?</li>
+            <li>Is the discount on an attachment larger than the cost of being wrong about needing it?</li>
+        </ul>
+        <blockquote><p>A bundle saves money on what you need and costs money on what you do not. The two numbers look identical on the checkout page.</p></blockquote>
+        <h2>The audit, in one pass</h2>
+        <p>Write the four essentials down: printer, ink, filter, mats. Compare that list against the bundle. If the bundle covers it and adds nothing you would refuse at full price, buy the bundle. If it covers it and adds a $320 attachment you are unsure about, buy the machine and the four essentials separately at 20% off and let the accessory wait for a real order from a real customer.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=783fPo7D2s_bxfQPYNJsmiRrhaOk_a9YOfP_b6DsTOlQM7K3eC1g4UVNTd4ZStbPiTf_bhU_b_bGVB5NbLgeKBnkkjiKcOEQNkoQMAF_bxAGg_c_c&new=https%3A%2F%2Feu.eufymake.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop eufyMake</a></p>
+        </div>
+        <p>The sale runs to November 30 and the discounts are real. The bundle is only as good as its contents, and the contents are four ordinary items and a set of very tempting extras.</p>
+        <p style="font-size:13px;color:#888;">Eufymake 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=783fPo7D2s_bxfQPYNJsmiRrhaOk_a9YOfP_b6DsTOlQM7K3eC1g4UVNTd4ZStbPiTf_bhU_b_bGVB5NbLgeKBnkkjiKcOEQNkoQMAF_bxAGg_c_c&new=https%3A%2F%2Feu.eufymake.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

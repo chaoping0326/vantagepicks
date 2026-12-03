@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mint Company: comprar moda y sneakers sin fallar la talla | VantagePicks</title>
+    <meta name="description" content="Mujer, hombre y sneakers, con precios de 99,90 a 450 euros y tiendas físicas: cómo usar la tienda para acertar la talla antes de pedir.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Lifestyle &middot; Themintcompany</span>
+                <h1>THE MINT COMPANY: COMPRAR MODA Y SNEAKERS SIN FALLAR LA TALLA</h1>
+                <p class="dek">The Mint Company no es una marca, es una tienda multimarca, y eso cambia la primera regla de compra: la talla que usas no existe, existen las tallas de cada marca que la tienda distribuye. En una misma cesta puedes tener una sudadera que talla grande, unos vaqueros que tallan justo y unas sneakers que tallan pequeño. Antes de pedir, averigua qué marcas hay y qué talla usas en cada una. Si ya has comprado alguna de esas marcas antes, ese dato vale más que cualquier tabla genérica de conversión.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 4 July 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>Tres puertas: mujer, hombre y sneakers</h2>
+        <p>La web se ordena en <strong>Women</strong>, <strong>Man</strong> y una sección propia de <strong>Sneakers</strong>. Que el calzado deportivo tenga entrada independiente dice mucho de dónde está el volumen de la tienda: es la categoría que más gente busca y la que más devoluciones genera. Si tu compra mezcla ropa y calzado, hazlo en dos pasos: primero resuelve la talla del calzado, porque es la que menos margen de ajuste tiene, y después la ropa, que admite más tolerancia.</p>
+        <table class="scores">
+            <thead><tr><th>Decisión</th><th>Qué comprobar</th><th>Por qué importa</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Talla de calzado</td><td>Talla de la marca, no la tuya habitual</td><td>Cada marca calza distinto</td></tr>
+            <tr>
+            <td>Talla de ropa</td><td>Medidas de la ficha, contorno de pecho y cadera</td><td>La etiqueta engaña entre marcas</td></tr>
+            <tr>
+            <td>Modelo</td><td>Si la ficha indica talla grande o pequeña</td><td>Ahorra una devolución</td></tr>
+            <tr>
+            <td>Precio</td><td>Tramo en el que estás comprando</td><td>De 99,90 a 450 euros hay mucha diferencia</td></tr>
+            <tr>
+            <td>Tienda física</td><td>Si el modelo está expuesto</td><td>Probar resuelve la duda en cinco minutos</td></tr>
+            <tr>
+            <td>Devolución</td><td>Plazo y condiciones</td><td>Decide cuánto puedes arriesgar</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0399mTMYeo6o05Gl9z2r5cxtDAsmMbJYnYHOHde8MfUsk1LLGkNAWLpLVkalqe0RK7cTTPFTKU3HGKBXd2RuOKO7bSvwATIzpCc_aiA_c_c&new=https%3A%2F%2Fwww.themintcompany.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">Shop Themintcompany</a>.</p>
+        <h2>Las sneakers se compran con el pie medido</h2>
+        <p>Para el calzado, mide el pie en centímetros y compara con la tabla de la marca concreta. Dos tallas nominales iguales pueden diferir medio número real, y en Sneakers la diferencia se nota al caminar, no al probar de pie. Si estás entre dos tallas, elige la mayor solo si vas a usar calcetín grueso; si no, la menor. Y revisa la forma de la horma: una puntera redonda perdona más que una afilada cuando el pie es ancho.</p>
+        <h2>El precio de la web abarca tramos muy distintos</h2>
+        <p>Los precios que aparecen en la página van de <strong>99,90 €</strong> a <strong>450 €</strong>, con piezas alrededor de <strong>160 €</strong>, <strong>220 €</strong>, <strong>285 €</strong> y <strong>340 €</strong>. Esa amplitud significa que la tienda no compite por precio, compite por selección. Por eso el orden correcto es: decide qué prenda necesitas, mira qué marcas la tienen, y solo entonces compara precios. Empezar por el precio en una multimarca te lleva a comprar la prenda que está rebajada, no la que te falta.</p>
+        <h2>La tienda física es la ventaja real</h2>
+        <p>La página se titula <strong>Visit our stores</strong>, y ahí está la información más útil de todo el sitio. Si tienes una tienda cerca, ve a probar la marca que te interesa y luego compra con la talla confirmada. Si no la tienes, escribe o llama y pregunta por las medidas reales del modelo: una tienda multimarca suele responder con datos concretos porque vive de la venta asistida. Ese correo cuesta dos minutos y evita una devolución de una semana.</p>
+        <h2>La newsletter no es un descuento permanente</h2>
+        <p>El formulario de suscripción promete novedades, ofertas exclusivas e inspiración. Trátalo como un canal de avisos, no como un cupón que vayas a tener siempre: las ofertas llegan cuando llegan, y las novedades suelen entrar a precio completo. Si te suscribes esperando un descuento inmediato, probablemente te decepcione. Si te suscribes porque quieres enterarte de cuándo entran rebajas o nuevas marcas, tiene sentido. Decide cuál de las dos cosas buscas antes de dar tu correo.</p>
+        <h2>La ficha de producto: qué mirar y en qué orden</h2>
+        <p>Una ficha útil responde a cuatro preguntas antes de que mires la foto: composición, medidas, talla recomendada y cuidados. Si falta alguna, pídela. La composición te dice si la prenda va a dar de sí o a encoger; las medidas te dicen si la talla nominal sirve; los cuidados te dicen si el precio real incluye tintorería. En calzado, añade la horma y el tipo de suela, porque son los dos datos que explican por qué dos personas con el mismo número no usan la misma talla.</p>
+        <h2>Cómo se construye un fondo de armario aquí</h2>
+        <p>En una multimarca conviene comprar pocas piezas y muy pensadas, porque el riesgo de talla es mayor y el precio medio también. La secuencia que funciona: una prenda base que ya sabes que usas, una pieza de temporada que combine con lo que tienes, y las sneakers al final, cuando ya has confirmado la talla. Si compras tres piezas nuevas a la vez, prueba todas el mismo día y decide rápido, porque el plazo de devolución corre desde la entrega, no desde que te las pruebes.</p>
+        <h2>Errores que cuestan una devolución</h2>
+        <ul>
+            <li>Comprar tu talla habitual en una marca que nunca has usado.</li>
+            <li>Elegir sneakers por la talla nominal y no por centímetros de pie.</li>
+            <li>Empezar la búsqueda por el precio y no por la prenda que necesitas.</li>
+            <li>Ignorar que hay tienda física y comprar a ciegas.</li>
+            <li>Dejar la prueba para el último día del plazo de devolución.</li>
+            <li>Suponer que la newsletter incluye un descuento inmediato.</li>
+        </ul>
+        <blockquote><p>En una multimarca la talla no es tuya, es de la marca: comprobar cuál es antes de pedir es el único paso que no se puede saltar.</p></blockquote>
+        <h2>Antes de pagar, tres comprobaciones</h2>
+        <p>Primero, que la talla elegida sea la de esa marca y no la tuya de siempre. Segundo, que el precio del carrito coincida con el de la ficha, porque en multimarca hay referencias que no entran en la misma promoción. Tercero, que sepas cuántos días tienes para devolver y quién paga el envío de vuelta. Con esas tres respuestas claras, la compra deja de ser una apuesta. Los precios y la disponibilidad cambian con las campañas, así que el total del carrito es el dato que manda.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0399mTMYeo6o05Gl9z2r5cxtDAsmMbJYnYHOHde8MfUsk1LLGkNAWLpLVkalqe0RK7cTTPFTKU3HGKBXd2RuOKO7bSvwATIzpCc_aiA_c_c&new=https%3A%2F%2Fwww.themintcompany.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">Ver la tienda The Mint Company</a></p>
+        </div>
+        <p>En resumen: resuelve primero la talla del calzado, compra por prenda y no por precio, usa la tienda física o pregunta las medidas por escrito, y lee el plazo de devolución antes de confirmar. La selección cambia cada temporada, así que la ficha del día de la compra es la que vale.</p>
+        <p style="font-size:13px;color:#888;">Themintcompany 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0399mTMYeo6o05Gl9z2r5cxtDAsmMbJYnYHOHde8MfUsk1LLGkNAWLpLVkalqe0RK7cTTPFTKU3HGKBXd2RuOKO7bSvwATIzpCc_aiA_c_c&new=https%3A%2F%2Fwww.themintcompany.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

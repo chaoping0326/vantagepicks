@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari Store, Scored: Five Categories Ranked From $90 to $5,900 | VantagePicks</title>
+    <meta name="description" content="The Ferrari official store scored category by category: collectibles 9.3, cashmere knitwear 8.9, leather 8.5, eyewear 8.2 and accessories 7.8. Store score 8.5/10.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Motorsport &middot; Official Store</span>
+                <h1>FERRARI STORE, SCORED CATEGORY BY CATEGORY</h1>
+                <p class="dek">A $90 poster and a $5,900 lambskin jacket, sold from the same checkout. We scored the official store&rsquo;s five categories out of 10 &mdash; and found that the badge costs the same everywhere while the object underneath it does not.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 14 October 2026 &nbsp;<span>|</span>&nbsp; 9 min read</div>
+            </div>
+            <div class="score-card">
+                <div class="label">Store Score</div>
+                <div class="score-num">8.5<small> /10</small></div>
+                <div class="score-note">Five categories, equal weight, scored on provenance, price logic, range depth and entry price.</div>
+                <div class="bars">
+                    <div>
+                        <div class="bar-row"><span>Collectibles</span><b>9.3</b></div>
+                        <div class="bar"><i style="width:93%"></i></div>
+                    </div>
+                    <div>
+                        <div class="bar-row"><span>Cashmere knitwear</span><b>8.9</b></div>
+                        <div class="bar"><i style="width:89%"></i></div>
+                    </div>
+                    <div>
+                        <div class="bar-row"><span>Leather goods &amp; outerwear</span><b>8.5</b></div>
+                        <div class="bar"><i style="width:85%"></i></div>
+                    </div>
+                    <div>
+                        <div class="bar-row"><span>Eyewear</span><b>8.2</b></div>
+                        <div class="bar"><i style="width:82%"></i></div>
+                    </div>
+                    <div>
+                        <div class="bar-row"><span>Accessories</span><b>7.8</b></div>
+                        <div class="bar"><i style="width:78%"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+            <p class="lead">Ferrari's official store is not one shop. It is a licensed-merchandise counter, a genuine leather atelier and a model-car cabinet sharing a single checkout, with the SS27 <em>&ldquo;Crafting Identities&rdquo;</em> runway show as the current shop window. We scored each category as its own shopping trip.</p>
+
+            <p>Five categories, equal weight, one ranking, prices from <strong>$90 to $5,900</strong>. Equal weight is deliberate: a $90 poster and a $5,900 jacket are not competing for the same buyer, so averaging them on one scale would only flatter the expensive end.</p>
+
+            <p>Short version: <strong>collectibles 9.3, cashmere knitwear 8.9, leather goods and outerwear 8.5, eyewear 8.2, accessories 7.8.</strong> Store score 8.5.</p>
+
+            <h2>WHAT THIS STORE ACTUALLY IS</h2>
+            <div class="h2-rule"></div>
+            <p>The homepage opens on THE CAROUSEL, a rotating set of featured objects, and the mix is the whole story: a 1:43 scale 12Cilindri Spider, a cashmere crew-neck, a leather tote, a pair of sunglasses.</p>
+            <p>That spread is unusual even for licensed commerce. The cheapest object on <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=832fqojmtcLI9EKaKmUZDUTBnGDo7RQbFJRWTy8uIfS4gHAKvc2gOBOyoNufDxiePobz6HWV4h2N2WLc_aRbRXarRIY9JKoeGqjQ6Hg_c_c&new=https%3A%2F%2Fstore.ferrari.com" target="_blank" rel="sponsored nofollow noopener">the store&rsquo;s own category pages</a> is a $90 poster and the most expensive is a $5,900 crackled lambskin jacket &mdash; a spread of more than sixty times inside a single brand.</p>
+            <p>It also means the categories are not interchangeable. A collectible is bought to keep, a jumper is bought to wear, a jacket is bought to own. One scorecard has to respect all three.</p>
+
+            <h2>HOW WE SCORE A CATEGORY</h2>
+            <div class="h2-rule"></div>
+            <p>Four inputs per category, all checkable on the store's own pages:</p>
+            <ul>
+                <li><strong>Provenance (35%)</strong> &mdash; is this an object Ferrari actually makes, or a licensed object with a Prancing Horse on it?</li>
+                <li><strong>Price-to-object logic (30%)</strong> &mdash; at the price, does something verifiable improve, or only the badge?</li>
+                <li><strong>Range depth (20%)</strong> &mdash; whether the category gives you a real choice or a single SKU.</li>
+                <li><strong>Entry price (15%)</strong> &mdash; what the cheapest official route into the category costs.</li>
+            </ul>
+            <p>Provenance carries the most weight because it is the one thing a competitor's merchandiser cannot copy. Price logic comes next, because a logo premium is not automatically a bad deal &mdash; it is a bad deal when the badge is all you are buying.</p>
+
+            <div class="callout">
+                <span class="callout-label">An evidence review, not a handling test</span>
+                <p>Scores come from published objects, published prices and the store's own framing of each category. We have not handled the lambskin, filled the tote or weighed the model.</p>
+                <p>Prices are US figures at the time of writing and can change without notice.</p>
+            </div>
+
+            <h2>1. COLLECTIBLES &mdash; 9.3</h2>
+            <div class="h2-rule"></div>
+            <p>The <strong>1:43 Ferrari 12Cilindri Spider in Verde bottiglia is $550</strong>, and it is the best object in the store for one reason: it is the car, at scale, in a named colour. Nothing about it needs the badge to justify itself.</p>
+            <p>The <strong>Official Scuderia Ferrari HP Poster &mdash; Schumacher 2000 Helmet &mdash; is $90</strong>, the cheapest official object on the site, and a piece of team history rather than a generic print.</p>
+            <p>Collectibles win because the price-to-object logic is visible. $550 buys a scale model; $90 buys an archival poster; both are things a collector can hold. Put that next to $180 for a cap and the value case explains itself.</p>
+            <p><strong>9.3</strong></p>
+
+            <h2>2. CASHMERE KNITWEAR &mdash; 8.9</h2>
+            <div class="h2-rule"></div>
+            <p>The <strong>Cashmere and Wool Crew-Neck Jumper is $890</strong> and the <strong>Zip-up cardigan in cashmere and wool is $1,390</strong>. Both are real garments in real fibre, at prices that sit in the same band as luxury knitwear with no badge at all.</p>
+            <p>The <strong>Cashwool beanie at $320</strong> and the <strong>Cashwool Scarf with Prancing Horse Motif at $420</strong> are the entry points, and they are the smartest buys in the category: the same material story, a third of the jumper's price, and they work in a wardrobe with no other Ferrari in it.</p>
+            <p>Knitwear scores below collectibles on range depth alone. Four pieces is a capsule, not a collection, and knitwear lives or dies on fit.</p>
+            <p><strong>8.9</strong></p>
+
+            <h2>3. LEATHER GOODS AND OUTERWEAR &mdash; 8.5</h2>
+            <div class="h2-rule"></div>
+            <p>This is the top of the store's ladder and the only category where the price is mostly material: <strong>Suede Leather Gloves at $490</strong>, the <strong>Ferrari GT Tote Bag Mini in Glossy Leather at $2,600</strong>, the <strong>Rubberized nappa leather bomber at $3,900</strong>, the <strong>Crackled Lambskin Jacket at $5,900</strong>.</p>
+            <p>Leather is the honest end of licensed commerce. A $5,900 lambskin jacket is a $5,900 jacket first; the Prancing Horse is a detail on it. That is the opposite of the $180 cap, where the object is generic and the badge is the product.</p>
+            <p>It lands third on access rather than quality: the entry is $490 and the next real step is $2,600. Almost nothing sits between, so you either enter at the gloves or you do not enter.</p>
+            <p><strong>8.5</strong></p>
+
+            <h2>4. EYEWEAR &mdash; 8.2</h2>
+            <div class="h2-rule"></div>
+            <p>One object: <strong>polished silver metal sunglasses with light grey lenses at $563</strong>. It is a well-chosen single SKU &mdash; metal frame, neutral lens, a shape that will not date &mdash; and it is priced against designer eyewear rather than against merchandise.</p>
+            <p>It scores 8.2 for the same reason knitwear loses a little: depth. A category of one is a recommendation, not a range. If the frame does not suit your face, the category is closed to you.</p>
+            <p><strong>8.2</strong></p>
+
+            <h2>5. ACCESSORIES &mdash; 7.8</h2>
+            <div class="h2-rule"></div>
+            <p>The <strong>Baseball cap with Prancing Horse patch is $180</strong>; the <strong>Notepad Inedita Montblanc Ferrari &mdash; Meisterst&uuml;ck Great Masters is $185</strong>; the <strong>Prancing Horse-Shaped Earrings are $490</strong>.</p>
+            <p>The Montblanc collaboration is the exception and the best thing in this category: at $185 it is a real object from a real stationery maker, and the Ferrari element is a co-signature rather than the whole product. The cap at $180 is the opposite &mdash; a generic cap with a patch, at twice the price of the poster.</p>
+            <p>Accessories rank last because the category is a price ladder without a logic. $180, $185 and $490 sit next to each other with no visible reason for the gaps except the size of the logo.</p>
+            <p><strong>7.8</strong></p>
+
+            <div class="pull">A $180 cap and a $5,900 jacket carry the same badge. Only one of them is a $5,900 object.</div>
+
+            <h2>WHERE THE STORE LOSES 1.5 POINTS</h2>
+            <div class="h2-rule"></div>
+            <p><strong>The categories do not sequence.</strong> The store sells a $90 poster and a $5,900 jacket with nothing on the page tying the rungs together, and the logic changes from category to category without being stated.</p>
+            <p><strong>Accessories is the clearest gap.</strong> A $180 cap, a $185 notebook and $490 earrings are three unrelated products at three unrelated prices; only the Montblanc piece justifies its number.</p>
+            <p><strong>Eyewear is a single SKU.</strong> Good design, no choice, and no way to spend less than $563 in the category.</p>
+            <p><strong>The apparel floor is show-derived.</strong> The SS27 &ldquo;Crafting Identities&rdquo; framing puts ready-to-wear at the centre of the homepage and the <strong>Long Dress with Boat Neck at $1,290</strong> carries it &mdash; but most of the store is still merchandise, and the page blurs the two.</p>
+            <p><strong>There is no discount on the page we reviewed.</strong> No promo code, no markdown rail. That is consistent with the positioning, and it means the price you see is the price you pay.</p>
+
+            <h2>THE FULL SCORECARD</h2>
+            <div class="h2-rule"></div>
+            <p>Five categories, equal weight, ranked. Entry price is the cheapest published object in each; the representative object is the one to point a first-time buyer at.</p>
+
+            <div class="table-wrap">
+                <table class="scores">
+                    <thead>
+                        <tr><th>#</th><th>Category</th><th>Score</th><th>Entry</th><th>Representative object</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Collectibles</td><td class="s" data-label="Score">9.3</td><td data-label="Entry">$90</td><td data-label="Object">Schumacher 2000 Helmet poster</td></tr>
+                        <tr><td>2</td><td>Cashmere knitwear</td><td class="s" data-label="Score">8.9</td><td data-label="Entry">$320</td><td data-label="Object">Cashwool beanie</td></tr>
+                        <tr><td>3</td><td>Leather goods &amp; outerwear</td><td class="s" data-label="Score">8.5</td><td data-label="Entry">$490</td><td data-label="Object">Suede leather gloves</td></tr>
+                        <tr><td>4</td><td>Eyewear</td><td class="s" data-label="Score">8.2</td><td data-label="Entry">$563</td><td data-label="Object">Silver metal sunglasses</td></tr>
+                        <tr><td>5</td><td>Accessories</td><td class="s" data-label="Score">7.8</td><td data-label="Entry">$180</td><td data-label="Object">Prancing Horse cap</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>WHAT TO BUY FIRST</h2>
+            <div class="h2-rule"></div>
+            <p>One object, then the alternatives. <strong>Buy the 1:43 12Cilindri Spider at $550.</strong> It is the only thing in the store that is a Ferrari rather than a product with a Ferrari on it, and it is priced like a collectible rather than like a badge.</p>
+            <p>If the budget is under $200, the $90 Schumacher poster is the honest entry. If the purchase is for wearing, start with the $320 Cashwool beanie or the $890 crew-neck rather than the leather, because those are the two places where the material carries the price.</p>
+
+            <div class="pc-grid">
+                <div class="pc buy">
+                    <h4>BUY, IN THIS ORDER</h4>
+                    <ul>
+                        <li>1. 1:43 12Cilindri Spider &mdash; $550</li>
+                        <li>2. Schumacher 2000 Helmet poster &mdash; $90</li>
+                        <li>3. Cashwool beanie &mdash; $320</li>
+                        <li>4. Cashmere and wool crew-neck &mdash; $890</li>
+                    </ul>
+                    <a class="pc-link" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=832fqojmtcLI9EKaKmUZDUTBnGDo7RQbFJRWTy8uIfS4gHAKvc2gOBOyoNufDxiePobz6HWV4h2N2WLc_aRbRXarRIY9JKoeGqjQ6Hg_c_c&new=https%3A%2F%2Fstore.ferrari.com" target="_blank" rel="sponsored nofollow noopener">See the collectibles</a>
+                </div>
+                <div class="pc skip">
+                    <h4>SKIP, OR BUY LAST</h4>
+                    <ul>
+                        <li>Prancing Horse cap &mdash; $180</li>
+                        <li>Prancing Horse-Shaped Earrings &mdash; $490</li>
+                        <li>Silver metal sunglasses &mdash; $563</li>
+                        <li>Crackled Lambskin Jacket &mdash; $5,900</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="verdict">
+                <h3>THE VERDICT</h3>
+                <div class="v-score">8.5 / 10</div>
+                <p>The official store scores best where the object is the product: a scale model in a named colour, a poster from a specific season, knitwear in real cashmere. It scores worst where the badge is the product.</p>
+                <p>Start with the $550 model or the $90 poster and the store makes sense. Start with the $180 cap and you have paid for a logo. The leather is worth the money if you were already buying leather; the accessories are not worth the money at all.</p>
+            </div>
+
+            <div class="cta-strip">
+                <h3>SHOP THE OFFICIAL STORE</h3>
+                <p>Collectibles from $90, cashmere knitwear from $320, leather gloves at $490. The SS27 &ldquo;Crafting Identities&rdquo; collection is on the same floor.</p>
+                <a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=832fqojmtcLI9EKaKmUZDUTBnGDo7RQbFJRWTy8uIfS4gHAKvc2gOBOyoNufDxiePobz6HWV4h2N2WLc_aRbRXarRIY9JKoeGqjQ6Hg_c_c&new=https%3A%2F%2Fstore.ferrari.com" target="_blank" rel="sponsored nofollow noopener">Visit the Ferrari Store</a>
+            </div>
+
+            <p style="font-size:13px;color:#9E9690;">Objects, prices and collection names were checked against store.ferrari.com at the time of publication and may change. Some links on this page are affiliate links; VantagePicks may earn a commission at no extra cost to you. Scores are editorial judgement based on published product information.</p>
+        </main>
+
+        <aside>
+            <div class="sticky">
+                <div class="side-box">
+                    <h4>THE SHORT VERSION</h4>
+                    <div class="sub">Five categories, ranked</div>
+                    <ul class="side-list">
+                        <li><span>1. Collectibles</span><b>9.3</b></li>
+                        <li><span>2. Cashmere knitwear</span><b>8.9</b></li>
+                        <li><span>3. Leather &amp; outerwear</span><b>8.5</b></li>
+                        <li><span>4. Eyewear</span><b>8.2</b></li>
+                        <li><span>5. Accessories</span><b>7.8</b></li>
+                    </ul>
+                    <a class="side-link" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=832fqojmtcLI9EKaKmUZDUTBnGDo7RQbFJRWTy8uIfS4gHAKvc2gOBOyoNufDxiePobz6HWV4h2N2WLc_aRbRXarRIY9JKoeGqjQ6Hg_c_c&new=https%3A%2F%2Fstore.ferrari.com" target="_blank" rel="sponsored nofollow noopener">Browse the store</a>
+                </div>
+                <div class="side-box">
+                    <h4>AT A GLANCE</h4>
+                    <div class="sub">The numbers behind the score</div>
+                    <ul class="side-list">
+                        <li><span>Categories scored</span><b>5</b></li>
+                        <li><span>Price span</span><b>$90&ndash;$5,900</b></li>
+                        <li><span>Scale model, 1:43</span><b>$550</b></li>
+                        <li><span>Cheapest object</span><b>$90</b></li>
+                        <li><span>Discounts on page</span><b>None</b></li>
+                    </ul>
+                </div>
+                <div class="side-box">
+                    <h4>THE PRICE LADDER</h4>
+                    <div class="sub">Four rungs that explain the store</div>
+                    <ul class="side-list">
+                        <li><span>Poster, official</span><b>$90</b></li>
+                        <li><span>1:43 scale model</span><b>$550</b></li>
+                        <li><span>Cashmere crew-neck</span><b>$890</b></li>
+                        <li><span>Lambskin jacket</span><b>$5,900</b></li>
+                    </ul>
+                </div>
+                <div class="side-box">
+                    <h4>THE ONE-LINE ANSWER</h4>
+                    <div class="sub">If you read nothing else</div>
+                    <p style="font-size:14px;">Buy the $550 1:43 model. It is the only object here that is a Ferrari rather than a product with a Prancing Horse on it.</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Bar matcha: grade, grams and 2 g sticks | VantagePicks</title>
+    <meta name="description" content="Ceremonial and Traditional at 19.95 EUR, sticks at 14.95 EUR, Okumidori at 30 g: how to choose a first matcha by grade and by gram, not by tin.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Supplements &middot; Health Bar</span>
+                <h1>HEALTH BAR MATCHA: GRADE, GRAMS AND 2 G STICKS</h1>
+                <p class="dek">Matcha is sold in a way that makes comparison almost impossible: a 30 g tin here, a box of seven 2 g sticks there, a bundle with a whisk somewhere else. Health Bar's shop, which imports organic matcha from Uji in Japan, puts all three formats on one page and prices them in euros, which at least makes the arithmetic possible. The useful first move is to convert everything to a price per gram, and then to decide which grade you actually drink.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 20 September 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>Two grades carry the shop, and they cost the same</h2>
+        <p>The two core products are <strong>Matcha Ceremonial</strong> and <strong>Matcha Traditional</strong>, both at <strong>19.95 EUR</strong>. That identical price is the most useful fact on the page, because it means the choice between them is not a budget decision. Ceremonial is the grade for drinking with water alone, where the leaf is the whole flavour; Traditional is the one that survives milk, sugar and a whisking jug without disappearing. If the plan is a morning bowl, buy ceremonial. If the plan is a latte, buy traditional and stop paying for a grade you are about to cover with milk.</p>
+        <h2>Beyond the two grades: single cultivar and caffeine-free</h2>
+        <p>Two more products sit outside that pair. <strong>Okumidori</strong> is sold as a single-cultivar matcha in a <strong>30 g</strong> tin, which is a different proposition from a blend: a single cultivar is bought for its own character rather than for consistency. <strong>Mulberry</strong> is the caffeine-free one, described as coming from Shimane, with tasting notes given as sweet and nutty across an intensity scale from mild to strong. If caffeine is the reason somebody avoids matcha, Mulberry is the product on this page that answers it, and it is worth reading its tasting note before assuming it tastes like the green teas you already know.</p>
+        <table class="scores">
+            <thead><tr><th>Product</th><th>Grade or type</th><th>Format</th><th>Price</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Matcha Ceremonial</td><td>Ceremonial grade</td><td>Tin, size on product page</td><td>19.95 EUR</td></tr>
+            <tr>
+            <td>Matcha Traditional</td><td>Traditional grade</td><td>Tin, size on product page</td><td>19.95 EUR</td></tr>
+            <tr>
+            <td>Okumidori</td><td>Single cultivar</td><td>30 g tin</td><td>On product page</td></tr>
+            <tr>
+            <td>Mulberry</td><td>Caffeine-free, Shimane</td><td>10 g format</td><td>On product page</td></tr>
+            <tr>
+            <td>To-Go Sticks</td><td>Ceremonial or Traditional</td><td>7 sticks of 2 g</td><td>14.95 EUR</td></tr>
+            <tr>
+            <td>Discovery Set</td><td>Sampler across grades</td><td>Set</td><td>Set price shown</td></tr>
+            <tr>
+            <td>Winter Drop</td><td>Seasonal bundle</td><td>Bundle</td><td>55 EUR</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d84dJ5eW3k3mK6bw_bQTVFUoKEmvFBVBVMc1SNCvf8oLVCv1GG6TOH3QCqKulqb8Oam4EphWQ8ntVgpAOu_bcB5AvPMFbwBpcbgtIxaw_c_c&new=https%3A%2F%2Fhealth-bar.com" target="_blank" rel="sponsored nofollow noopener">Shop Health Bar</a>.</p>
+        <h2>The sticks are convenient, not cheap</h2>
+        <p>The <strong>To-Go Sticks</strong> at <strong>14.95 EUR</strong> hold seven sachets of <strong>2 g</strong>, so the box contains <strong>14 g</strong> of matcha. That works out at roughly <strong>1.07 EUR a gram</strong>. The same shop sells loose matcha by the tin, and a tin of ceremonial at 19.95 EUR is very unlikely to contain only 14 g, which means the sticks are paying for portioning and portability rather than for tea. They are the right buy for a commute, a hotel room or an office where a tin and a whisk are not going to happen. They are the wrong buy for a daily bowl at home.</p>
+        <h2>Free shipping at 49 EUR sets the basket</h2>
+        <p>Shipping is free from <strong>49 EUR</strong>, and the shop ships within Germany in <strong>2 to 3 working days</strong>. Those two facts together decide the basket shape. Two tins of ceremonial come to 39.90 EUR and do not qualify; add a box of sticks at 14.95 EUR and the order clears the threshold with something you will actually use. A single tin plus a Discovery Set clears it faster and introduces a grade you have not tried. Buying a third tin of the same grade to reach 49 EUR is the only version of this that wastes money.</p>
+        <h2>The calendar is part of the product</h2>
+        <p>This shop sells on a schedule, and the page says so plainly: pre-orders close on <strong>31 October</strong> with dispatch from <strong>24 November</strong>, and the Christmas order deadline is <strong>Friday 18 December at 12:00</strong> for delivery in 2 to 3 working days. November is described as a run of surprise drops rather than a single promotion. If matcha is a gift, the date is the constraint, not the price. If it is for yourself, waiting for a drop may cost you the shipping threshold but never the tea.</p>
+        <h2>Discounts, and what 25% applies to</h2>
+        <p>The page advertises <strong>up to 25% off organic matcha</strong> in its seasonal block. As with every percentage of this kind, the number describes the best case in a group rather than the product in your basket, and the products themselves carry the price. The practical use of the discount is to try a grade you would not otherwise buy at full price: a first ceremonial tin at a reduction is a cheap experiment, while a third tin of the grade you already drink is not an experiment at all.</p>
+        <h2>What the page will not tell you about taste</h2>
+        <p>Tasting notes on a product page are written by the seller, and the intensity scale from mild to strong is a rough guide rather than a measurement. What the page does give you that is genuinely useful is the origin: Uji for the core range and Shimane for the Mulberry, both organic. Origin tells you the style of the tea. It does not tell you whether you will like it, and no grade name settles that either. Buy the smallest format of any new grade, drink it three times, then commit.</p>
+        <ul>
+            <li>Convert every format to a price per gram before comparing anything.</li>
+            <li>Choose ceremonial for water, traditional for milk, and do not pay ceremonial prices for a latte.</li>
+            <li>Buy the smallest format of a new grade before committing to a tin.</li>
+            <li>Read the Mulberry tasting note if caffeine-free is the reason for the purchase.</li>
+            <li>Batch to 49 EUR with a set or sticks rather than with a duplicate tin.</li>
+            <li>Check the pre-order and Christmas cut-off dates before buying a gift.</li>
+        </ul>
+        <blockquote><p>A 14 g box of sticks costs more per gram than the tin it is meant to replace, and that is fine, as long as you are paying for portability rather than for tea.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Grade first, format second, calendar third. Decide between ceremonial and traditional by how you drink it, buy a small format of anything unfamiliar, and use the sticks for the days when a tin is not practical.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d84dJ5eW3k3mK6bw_bQTVFUoKEmvFBVBVMc1SNCvf8oLVCv1GG6TOH3QCqKulqb8Oam4EphWQ8ntVgpAOu_bcB5AvPMFbwBpcbgtIxaw_c_c&new=https%3A%2F%2Fhealth-bar.com" target="_blank" rel="sponsored nofollow noopener">Shop Health Bar matcha</a></p>
+        </div>
+        <p>Prices, set contents and dispatch dates are the ones the shop states at the time of writing, and the seasonal blocks change through the winter. The basket total is the only reliable figure.</p>
+        <p style="font-size:13px;color:#888;">Health Bar 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=d84dJ5eW3k3mK6bw_bQTVFUoKEmvFBVBVMc1SNCvf8oLVCv1GG6TOH3QCqKulqb8Oam4EphWQ8ntVgpAOu_bcB5AvPMFbwBpcbgtIxaw_c_c&new=https%3A%2F%2Fhealth-bar.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

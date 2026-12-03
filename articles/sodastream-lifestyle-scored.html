@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sodastream Italia: scegliere il gasatore giusto senza pagare due volte | VantagePicks</title>
+    <meta name="description" content="I gasatori in pagina vanno da 49,90 € a 169,90 €, ma il prezzo vero è la ricarica. Come leggere Value Pack, MegaPack e le famiglie Terra, Duo e Fresh.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Lifestyle &middot; Sodastream</span>
+                <h1>SODASTREAM ITALIA: SCEGLIERE IL GASATORE GIUSTO SENZA PAGARE DUE VOLTE</h1>
+                <p class="dek">Un gasatore costa meno di quanto costi usarlo. È questa la prima cosa da capire guardando la pagina di Sodastream Italia, dove i modelli in evidenza partono da 49,90 € e arrivano a 169,90 €, sempre con l'IVA compresa. La differenza tra il modello più economico e il più caro è di 120 €, una cifra che si recupera o si perde nelle prime settimane, a seconda di quante bombole e quante bottiglie comprerai dopo.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 8 July 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>Il prezzo che conta non è quello del gasatore</h2>
+        <p>La macchina è un acquisto una volta sola; <strong>la CO2 è un abbonamento che non hai firmato</strong>. Prima di confrontare i modelli, decidi quante bombole al mese consumi davvero: chi beve acqua gassata a ogni pasto cambia bombola molto più spesso di chi la apre quando arrivano ospiti. Se il consumo è alto, il risparmio per litro diventa la variabile principale e il prezzo d'acquisto passa in secondo piano. Se il consumo è basso, il contrario: pagare 169,90 € per una macchina che userai due volte a settimana è la scelta più costosa del listino.</p>
+        <p>C'è poi il costo delle bottiglie. Ogni gasatore lavora con bottiglie sue, e una bottiglia usurata o incompatibile è il motivo più comune per cui una macchina finisce in un armadio. Prima di ordinare, controlla quante bottiglie sono comprese nella confezione e quante ne serviranno in casa: due bottiglie sono la dotazione minima sensata, una sola significa lavare e riempire ogni giorno.</p>
+        <h2>Come leggere i nomi in pagina</h2>
+        <table class="scores">
+            <thead><tr><th>Nome in pagina</th><th>Cosa indica</th><th>Da controllare</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Terra</td><td>Una delle famiglie di gasatori</td><td>Dimensioni e ingombro sul piano cucina</td></tr>
+            <tr>
+            <td>Duo</td><td>Famiglia con due funzioni dichiarate nel nome</td><td>Che la seconda funzione ti serva davvero</td></tr>
+            <tr>
+            <td>Fresh</td><td>Linea con bottiglia dedicata</td><td>Quante bottiglie sono incluse</td></tr>
+            <tr>
+            <td>Fresh Plus</td><td>Versione successiva della stessa linea</td><td>La differenza reale rispetto a Fresh</td></tr>
+            <tr>
+            <td>Gaia</td><td>Modello compatto, finitura chiara</td><td>Altezza utile sotto i pensili</td></tr>
+            <tr>
+            <td>Art</td><td>Modello con finitura più curata</td><td>Il sovrapprezzo rispetto a Classic</td></tr>
+            <tr>
+            <td>Classic</td><td>Modello base della linea</td><td>Che il risparmio non tolga la funzione che ti serve</td></tr>
+            <tr>
+            <td>Value Pack</td><td>Confezione con dotazione extra</td><td>Cosa c'è dentro oltre alla macchina</td></tr>
+            <tr>
+            <td>MegaPack</td><td>Confezione più grande del Value Pack</td><td>Quante bombole e bottiglie include</td></tr>
+            <tr>
+            <td>Nero / Bianco</td><td>Solo finitura, non prestazioni</td><td>Il colore che convive con la cucina</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=02267_aeWTknvijVAh6mVMBWcsunH_bWdJyUjS2DvMN_a3ihlR16kJs06eiOMJLAg8r2o1mH_a24Is5YXkjDU1YR8NioRIZNYbtAm3vtJA_c_c&new=https%3A%2F%2Fwww.sodastream.it%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sodastream</a>.</p>
+        <p>La tabella serve a non pagare un nome. Nero e Bianco sono colori, non livelli di qualità: a parità di famiglia, il prezzo non dovrebbe cambiare per la finitura. Value Pack e MegaPack, invece, sono confezioni e vanno confrontate sul contenuto — bombole, bottiglie, sciroppi — non sul prezzo assoluto, perché una confezione da 169,90 € può costare meno di una da 109,90 € più tre acquisti separati.</p>
+        <h2>Il calcolo che decide l'acquisto</h2>
+        <p>Prendi il prezzo della confezione, dividilo per il numero di bombole incluse e aggiungi il costo della bombola di ricambio. Quella cifra, moltiplicata per le bombole che consumi in un anno, è il vero costo del primo anno. Rifallo per il modello superiore: spesso la differenza si riduce a pochi euro al mese, e a quel punto la scelta dipende dall'ingombro e dall'estetica, non dal budget. Se invece la differenza resta ampia, il modello base è la risposta giusta e il risparmio va messo in bombole. C'è un caso in cui il calcolo si ribalta: se in casa si consumano più di due bombole al mese, il tempo speso a cercare la ricarica diventa il costo vero, e conviene scegliere la confezione che include più bombole anche pagando la macchina di più. Il risparmio, in quel caso, non è sul prezzo ma sulle settimane in cui non devi pensare alla scorta.</p>
+        <h2>Cinque controlli prima di pagare</h2>
+        <ul>
+            <li>Che la confezione indichi quante bombole contiene, perché è la voce che si ripete ogni mese.</li>
+            <li>Che le bottiglie incluse siano lavabili in lavastoviglie, altrimenti la manutenzione quotidiana diventa un motivo per non usare la macchina.</li>
+            <li>Che l'altezza del gasatore stia sotto i pensili, se lo tieni in cucina e non in dispensa.</li>
+            <li>Che la pagina delle offerte sia separata dal listino: le promozioni cambiano più spesso dei prezzi.</li>
+            <li>Che l'iscrizione alla newsletter dia un codice sconto spendibile subito, non solo in futuro.</li>
+        </ul>
+        <h2>La newsletter conviene più del modello superiore</h2>
+        <p>La pagina apre con un invito a iscriversi per ricevere un codice sconto e promette in anteprima offerte, sconti esclusivi e novità sui prodotti. Su un catalogo di poche decine di euro di differenza tra un modello e l'altro, lo sconto di benvenuto vale spesso più della scelta del modello. Iscriviti prima di decidere, aspetta il codice, e usa il tempo per misurare lo spazio in cucina: sono le due cose che cambiano l'acquisto più di qualsiasi recensione.</p>
+        <h2>Cosa non comprare</h2>
+        <p>Non comprare il MegaPack se è la tua prima macchina: stai pagando in anticipo un consumo che non conosci. Non comprare il modello Art se la differenza è solo la finitura e la cucina è chiusa. Non comprare una seconda macchina per il piano di sopra, perché una bombola si sposta e la macchina no. E non comprare lo sciroppo prima di aver provato l'acqua gassata naturale: molti lo tengono in dispensa per mesi.</p>
+        <blockquote><p>Il gasatore è un elettrodomestico che si compra una volta e si valuta per sempre. La bombola, invece, si compra ogni mese e decide se l'acquisto è stato intelligente.</p></blockquote>
+        <h2>Cosa guardare nella pagina delle offerte</h2>
+        <p>La sezione delle offerte è dove il catalogo si muove, e conviene aprirla prima del listino. Le confezioni in promozione sono spesso quelle appena rinnovate, il che significa due cose utili: il prezzo è più basso e la dotazione è quella nuova. Il rovescio è che le scorte finiscono prima, quindi se il modello che vuoi è in offerta, la decisione va presa in giorni e non in settimane. Se invece l'offerta riguarda un modello che non avevi considerato, lascia perdere: uno sconto non cambia lo spazio in cucina. Un'abitudine utile è confrontare la confezione in offerta con la stessa confezione a prezzo pieno, non con il modello base: è l'unico confronto che dice se la promozione è reale o se stai solo comprando più roba.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=02267_aeWTknvijVAh6mVMBWcsunH_bWdJyUjS2DvMN_a3ihlR16kJs06eiOMJLAg8r2o1mH_a24Is5YXkjDU1YR8NioRIZNYbtAm3vtJA_c_c&new=https%3A%2F%2Fwww.sodastream.it%2F" target="_blank" rel="sponsored nofollow noopener">Vai al negozio Sodastream</a></p>
+        </div>
+        <p>I prezzi citati sono quelli mostrati in pagina al momento del controllo, in euro e con IVA compresa, e vanno da 49,90 € a 169,90 €. Modelli, confezioni e promozioni cambiano con il catalogo, quindi il prezzo valido è quello che vedi al momento dell'ordine.</p>
+        <p style="font-size:13px;color:#888;">Sodastream 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=02267_aeWTknvijVAh6mVMBWcsunH_bWdJyUjS2DvMN_a3ihlR16kJs06eiOMJLAg8r2o1mH_a24Is5YXkjDU1YR8NioRIZNYbtAm3vtJA_c_c&new=https%3A%2F%2Fwww.sodastream.it%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>

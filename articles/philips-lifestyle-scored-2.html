@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Philips Austria at Black Friday: Register First, Then Decide What You Need | VantagePicks</title>
+    <meta name="description" content="The Austrian Philips store asks you to sign up before it shows the sale. How to read the 40% headline, the €40 shipping line and the 45-day return window.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Lifestyle &middot; Philips</span>
+                <h1>PHILIPS AUSTRIA AT BLACK FRIDAY: REGISTER FIRST, THEN DECIDE WHAT YOU NEED</h1>
+                <p class="dek">The Austrian Philips store does not open Black Friday with a product. It opens with an invitation: sign up now and get early access to the sale. That order of events is the most useful thing on the page, because it separates two decisions that most shoppers make at the same time — whether to buy, and whether to buy this week. Register first, look second, and the discount stops being the reason you are on the site.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 1 November 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>Register, Then Wait for the Number</h2>
+        <p>The sign-up block sits above the products and promises early access to the sales and a head start on the Black Friday offer. There is nothing clever to do with it except use it: register, note the date the sale opens, and spend the waiting time writing down what you actually need. The reason is practical rather than moral. Early access only pays off if you already know which item you are looking for when the gate opens, because the first hour of a sale rewards a prepared list and punishes browsing.</p>
+        <p>The page also offers shoppers later payment with Klarna. That is worth knowing before the sale rather than during it, because a pay-later option changes how a price feels without changing what it costs. Decide the total you are willing to spend, then choose the payment method; the other order produces a basket that is easy to pay for and hard to justify.</p>
+        <h2>Two Launches, Two Different Purchases</h2>
+        <table class="scores">
+            <thead><tr><th>What the page pushes</th><th>What it is for</th><th>Buy it if</th><th>Check before ordering</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Philips Lumea 9900 Pro</td><td>At-home IPL hair removal</td><td>You will follow a schedule over several months</td><td>The treatment plan, and whether your skin and hair fit it</td></tr>
+            <tr>
+            <td>Next-Generation DiamondClean</td><td>Daily tooth cleaning</td><td>You already brush twice a day</td><td>Which brush heads fit, and what is in the box</td></tr>
+            <tr>
+            <td>Household appliances, up to 40% off</td><td>Kitchen and home</td><td>A named appliance has actually failed</td><td>Model number, energy use, delivery date</td></tr>
+            <tr>
+            <td>New arrivals in the range</td><td>The newest models</td><td>The new feature is the reason you are buying</td><td>Whether last year's model does the same job</td></tr>
+            <tr>
+            <td>Technologies for your patients</td><td>Clinics and practices</td><td>You are buying for a practice</td><td>The sales channel — this is not a direct-buy section</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=05b9Zmk2Uh3Jzddy52my4pe9Pi32fQvrzbzezWCPZa70dAD5kvzab46YzJeoscTiAw5is8JgnJrmdNmWIC73zHleGIlUdEHVS4BfPw_c_c&new=https%3A%2F%2Fwww.philips.at%2F" target="_blank" rel="sponsored nofollow noopener">Shop Philips</a>.</p>
+        <p>Two of those rows are launches and three are not, and the launches are the ones most likely to be bought for the wrong reason. A new model number is a reason to read the specification, not a reason to replace a working device. The single question that separates the two: is there a job the current device does badly, or is there only a year printed on the box?</p>
+        <h2>The 40% Is a Ceiling, Not a Price</h2>
+        <p>The headline reads up to 40% off household appliances, and the phrase doing the work is <em>up to</em>. A category-level cap describes the best discount anywhere in that category, which means the appliance you want may be discounted far less, or not at all. The honest way to shop it is to find the item first and read its price second: open the product page, note the current figure, and compare it with the 40% claim rather than with the number you hoped to see.</p>
+        <p>This is also why the deals hub and the appliance category should be read separately. The deals hub collects whatever is discounted; the category shows what exists. If you shop only the hub, you buy from the discount's point of view. If you shop the category first and then check the hub for the same model, you buy from yours.</p>
+        <h2>The €40 Line Is a Shipping Rule</h2>
+        <p>Delivery is free from €40. That is a low threshold, and low thresholds invite filling. A brush head, a replacement shaver foil, a travel case: useful items, none of them a reason to open an order. The rule to apply is arithmetic rather than emotional. If the gap to €40 is a few euros and you will use the filler within a month, add it. If the gap is large, the shipping charge is cheaper than the thing you would buy to avoid it.</p>
+        <h2>45 Days Is the Real Argument</h2>
+        <p>The store offers 45 days to return an order, and that single number changes what a purchase means. A device you can live with for six weeks and still send back is a different risk from one you must judge on the day it arrives. It is also the reason to buy the item you are least sure about from here rather than from a shop where you can only look at the box. Test the thing that worries you in the first week — the noise, the charge, the grip, the app — and keep the packaging until you are sure.</p>
+        <p>Read the money-back guarantee as a separate promise from the return window. The page advertises both, and a guarantee of that kind usually hangs on registration and on a deadline rather than on simply sending the device back. If you are buying because of a guarantee, the conditions are the part to read before checkout, not after.</p>
+        <h2>What to Leave Out</h2>
+        <ul>
+            <li>The clinical and professional section: patient monitoring, imaging and practice technology are sold through another channel.</li>
+            <li>A second device in the same category before the first one has been used for a month.</li>
+            <li>Accessories bought in the same order as a device you have not yet switched on.</li>
+            <li>A discounted appliance that replaces something that still works and is not on your list.</li>
+            <li>A pay-later plan chosen before you know the total.</li>
+        </ul>
+        <blockquote><p>A sale decides when you buy. Only the broken thing at home decides what you buy.</p></blockquote>
+        <h2>The Order to Place</h2>
+        <p>Write the list before the sale opens: the one device whose job is currently done badly, one consumable you will use within a month, and nothing else. Register for early access, wait for the gate, buy the device at whatever the page says, and use the 45 days to test it properly. If nothing on the list was broken, the correct order this Black Friday is no order — and the store will still be there in January.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=05b9Zmk2Uh3Jzddy52my4pe9Pi32fQvrzbzezWCPZa70dAD5kvzab46YzJeoscTiAw5is8JgnJrmdNmWIC73zHleGIlUdEHVS4BfPw_c_c&new=https%3A%2F%2Fwww.philips.at%2F" target="_blank" rel="sponsored nofollow noopener">Shop Philips</a></p>
+        </div>
+        <p>The 40% headline, the free-delivery threshold from €40, the 45-day return window and the payment options are the conditions shown on the Austrian store at the time of writing. Promotions and stock change, so confirm the current terms on the product page before ordering.</p>
+        <p style="font-size:13px;color:#888;">Philips 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=05b9Zmk2Uh3Jzddy52my4pe9Pi32fQvrzbzezWCPZa70dAD5kvzab46YzJeoscTiAw5is8JgnJrmdNmWIC73zHleGIlUdEHVS4BfPw_c_c&new=https%3A%2F%2Fwww.philips.at%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>
