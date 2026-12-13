@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Picture Organic Clothing : lire le nom avant le prix | VantagePicks</title>
+    <meta name="description" content="De la PARKER à 189,90 $ à la HURON GORE-TEX 3L à 689,90 $ : comment trier les vestes Picture, ce que le nom indique et quelle couche acheter en premier.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --ink:#141218; --ink-mid:#221F28; --burgundy:#8B2252; --burgundy-light:#B83A72;
+            --gold:#D4A84B; --cream:#FAF8F4; --cream-deep:#F0ECE4; --warm:#6E6460;
+            --muted:#9E9690; --line:#E2DCD4; --white:#FFF;
+            --shadow:0 8px 24px rgba(20,18,24,0.10); --shadow-lg:0 14px 40px rgba(20,18,24,0.16);
+            --t:all .3s ease;
+        }
+        body { font-family:'Source Sans 3',sans-serif; background:var(--cream); color:var(--warm); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Bebas Neue',sans-serif; color:var(--ink); letter-spacing:0.5px; }
+        .container { max-width:1260px; margin:0 auto; padding:0 24px; }
+
+        header { position:sticky; top:0; z-index:999; background:rgba(250,248,244,0.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+        .logo { font-family:'Bebas Neue',sans-serif; font-size:26px; color:var(--burgundy); text-decoration:none; letter-spacing:1.5px; }
+        .logo span { color:var(--ink); }
+        .nav-links a { color:var(--warm); text-decoration:none; margin-left:32px; font-size:14px; font-weight:600; text-transform:uppercase; letter-spacing:0.8px; transition:var(--t); }
+        .nav-links a:hover { color:var(--burgundy); }
+
+        /* ARTICLE HERO */
+        .article-hero { background:var(--ink); padding:60px 0 56px; }
+        .hero-grid { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; align-items:end; }
+        .kicker { display:inline-block; background:var(--burgundy); color:#fff; font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; padding:6px 14px; border-radius:3px; margin-bottom:22px; }
+        .article-hero h1 { font-size:66px; line-height:1.02; color:#fff; margin-bottom:20px; }
+        .article-hero .dek { color:#B9B2BA; font-size:18px; max-width:660px; }
+        .byline { margin-top:28px; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1.2px; font-weight:700; }
+        .byline span { color:var(--muted); font-weight:600; }
+        .score-card { background:linear-gradient(160deg,var(--ink-mid),#2A1F2E); border:1px solid rgba(212,168,75,0.22); border-radius:8px; padding:26px 24px; }
+        .score-card .label { color:var(--muted); font-size:11px; letter-spacing:2px; text-transform:uppercase; font-weight:700; }
+        .score-num { font-family:'Bebas Neue',sans-serif; font-size:64px; color:var(--gold); line-height:1; margin:8px 0 0; }
+        .score-num small { font-size:20px; color:var(--muted); letter-spacing:1px; }
+        .score-note { color:#B9B2BA; font-size:13px; margin-top:6px; }
+        .bars { margin-top:20px; display:grid; gap:12px; }
+        .bar-row { display:flex; justify-content:space-between; font-size:11px; color:#B9B2BA; text-transform:uppercase; letter-spacing:0.8px; font-weight:600; }
+        .bar-row b { color:var(--gold); letter-spacing:0.5px; }
+        .bar { height:4px; background:rgba(255,255,255,0.10); border-radius:2px; margin-top:5px; overflow:hidden; }
+        .bar i { display:block; height:100%; background:linear-gradient(90deg,var(--burgundy),var(--gold)); border-radius:2px; }
+
+        /* LAYOUT */
+        .article-shell { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:56px; padding:64px 24px 20px; }
+        .article { max-width:780px; font-size:17px; }
+        .article p { margin-bottom:22px; }
+        .article .lead { font-size:19px; color:var(--ink); }
+        .article h2 { font-size:40px; line-height:1.06; margin:56px 0 0; }
+        .h2-rule { width:48px; height:3px; background:var(--burgundy); border-radius:2px; margin:14px 0 22px; }
+        .article h3 { font-family:'Source Sans 3',sans-serif; font-size:20px; font-weight:700; margin:34px 0 8px; color:var(--ink); }
+        .article ul, .article ol { margin:0 0 22px 22px; }
+        .article li { margin-bottom:9px; }
+        .article li strong, .article p strong { color:var(--ink); }
+        .article a:not(.btn-gold) { color:var(--burgundy); font-weight:600; text-decoration:none; border-bottom:1px solid rgba(139,34,82,0.25); }
+        .article a:not(.btn-gold):hover { color:var(--burgundy-light); border-bottom-color:var(--burgundy-light); }
+
+        .callout { background:var(--cream-deep); border-left:3px solid var(--gold); padding:22px 26px; border-radius:0 6px 6px 0; margin:28px 0; }
+        .callout p { margin-bottom:0; font-size:16px; }
+        .callout p + p { margin-top:10px; }
+        .callout .callout-label { display:block; font-family:'Bebas Neue',sans-serif; font-size:18px; letter-spacing:1.2px; color:var(--burgundy); margin-bottom:8px; }
+        .pull { font-family:'Bebas Neue',sans-serif; font-size:32px; line-height:1.2; color:var(--ink); letter-spacing:0.5px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:26px 0; margin:36px 0; }
+
+        .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--white); margin:28px 0; }
+        table.scores { width:100%; border-collapse:collapse; font-size:15px; min-width:560px; }
+        table.scores th { background:var(--cream-deep); color:var(--ink); font-size:11px; text-transform:uppercase; letter-spacing:1px; text-align:left; padding:12px 16px; border-bottom:1px solid var(--line); }
+        table.scores td { padding:13px 16px; border-bottom:1px solid var(--line); vertical-align:top; }
+        table.scores tr:last-child td { border-bottom:none; }
+        table.scores td:first-child { color:var(--ink); font-weight:700; }
+        table.scores td.s { font-family:'Bebas Neue',sans-serif; font-size:22px; color:var(--burgundy); letter-spacing:0.5px; white-space:nowrap; }
+        table.scores td:nth-child(3) { white-space:nowrap; }
+
+        .pc-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin:30px 0; }
+        .pc { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:26px 26px 20px; }
+        .pc h4 { font-size:22px; letter-spacing:1px; margin-bottom:12px; }
+        .pc.buy h4 { color:var(--ink); }
+        .pc.skip h4 { color:var(--burgundy); }
+        .pc ul { list-style:none; margin:0; }
+        .pc li { font-size:15px; padding:0 0 10px 18px; position:relative; margin:0; }
+        .pc li::before { content:'—'; position:absolute; left:0; color:var(--muted); }
+        .pc .pc-link { display:inline-block; margin-top:6px; font-size:14px; }
+
+        .verdict { background:var(--ink); border-radius:8px; padding:38px 36px; margin:40px 0; }
+        .verdict h3 { font-family:'Bebas Neue',sans-serif; font-size:32px; color:#fff; letter-spacing:1px; margin:0 0 4px; }
+        .verdict .v-score { font-family:'Bebas Neue',sans-serif; font-size:46px; color:var(--gold); line-height:1; margin-bottom:16px; }
+        .verdict p { color:#C9C3C6; font-size:16px; margin-bottom:0; }
+        .verdict p + p { margin-top:14px; }
+
+        .cta-strip { background:var(--burgundy); border-radius:8px; padding:42px 36px; text-align:center; margin:44px 0 20px; }
+        .cta-strip h3 { font-size:38px; color:#fff; letter-spacing:1px; margin-bottom:10px; }
+        .cta-strip p { color:rgba(255,255,255,0.78); font-size:15px; margin-bottom:24px; }
+        .btn-gold { display:inline-block; background:var(--gold); color:var(--ink); padding:15px 38px; border-radius:4px; text-decoration:none; font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:13px; transition:var(--t); }
+        .btn-gold:hover { background:#E3BC67; transform:translateY(-3px); box-shadow:0 10px 26px rgba(0,0,0,0.25); }
+
+        aside .sticky { position:sticky; top:96px; }
+        .side-box { background:var(--white); border:1px solid var(--line); border-radius:8px; padding:24px; margin-bottom:18px; }
+        .side-box h4 { font-size:20px; letter-spacing:1px; margin-bottom:6px; }
+        .side-box .sub { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:14px; }
+        .side-list { list-style:none; font-size:14px; }
+        .side-list li { display:flex; justify-content:space-between; gap:12px; padding:9px 0; border-bottom:1px dashed var(--line); }
+        .side-list li:last-child { border-bottom:none; }
+        .side-list b { color:var(--burgundy); font-weight:700; white-space:nowrap; }
+        .side-link { display:block; text-align:center; background:var(--ink); color:#fff; text-decoration:none; padding:13px; border-radius:4px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; transition:var(--t); margin-top:16px; }
+        .side-link:hover { background:var(--burgundy); }
+
+        footer { background:var(--ink); padding:60px 0 30px; margin-top:30px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:16px; font-family:'Source Sans 3',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.5px; }
+        .footer-col p { color:var(--muted); font-size:14px; }
+        .footer-col a { display:block; color:var(--muted); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--t); }
+        .footer-col a:hover { color:var(--gold); }
+        .copyright { text-align:center; color:#4A4450; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); }
+
+        @media(max-width:992px) {
+            .hero-grid, .article-shell, .pc-grid, .footer-grid { grid-template-columns:1fr; }
+            .article-hero h1 { font-size:44px; }
+            .article-shell { gap:32px; }
+            aside .sticky { position:static; }
+            .footer-grid { grid-template-columns:repeat(2,1fr); }
+        }
+        @media(max-width:640px) {
+            .article-hero { padding:44px 0 40px; }
+            .article-hero h1 { font-size:38px; }
+            .article h2 { font-size:32px; }
+            .nav-links { display:none; }
+            .pc-grid { grid-template-columns:1fr; }
+            .verdict, .cta-strip { padding:28px 22px; }
+            .table-wrap { border:0; background:transparent; overflow:visible; }
+            table.scores { display:block; min-width:0; font-size:14px; }
+            table.scores thead { display:none; }
+            table.scores tbody { display:block; }
+            table.scores tr { display:block; background:var(--white); border:1px solid var(--line); border-radius:8px; padding:4px 0 10px; margin-bottom:12px; }
+            table.scores td { display:flex; gap:10px; padding:5px 16px; border:0; }
+            table.scores td:first-child { display:block; font-size:17px; padding:11px 16px 6px; }
+            table.scores td::before { content:attr(data-label); flex:0 0 92px; color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:0.8px; padding-top:4px; }
+            table.scores td:first-child::before { content:none; }
+            table.scores td.s { font-size:20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a href="../index.html" class="logo">VANTAGE<span>PICKS</span></a>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="../index.html#guides">Reviews</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#privacy">Privacy</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="kicker">Fashion &middot; Picture Organic Clothing</span>
+                <h1>PICTURE ORGANIC CLOTHING : LIRE LE NOM AVANT LE PRIX</h1>
+                <p class="dek">Entre la PARKER à <strong>189,90 $</strong> et la HURON GORE-TEX 3L à <strong>689,90 $</strong>, il y a cinq cents dollars d'écart, et cet écart ne raconte pas la même histoire selon la pièce. Trier les vestes par ce que leur nom annonce — membrane, isolation, couche intermédiaire — donne un ordre d'achat plus utile que l'ordre d'affichage de la collection, parce qu'une veste à 249,90 $ peut être la bonne réponse là où une veste à 439,90 $ ne l'est pas.</p>
+                <div class="byline">VantagePicks Editorial &nbsp;<span>|</span>&nbsp; Published 27 October 2026 &nbsp;<span>|</span>&nbsp; 7 min read</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container article-shell">
+        <main class="article">
+        <h2>Ce que le nom indique, et ce qu'il ne dit pas</h2>
+        <p>Dans cette liste, seuls quatre mots portent une information technique : <strong>GORE-TEX</strong>, <strong>3L</strong> pour la version trois couches, <strong>PUFFER</strong> pour une pièce isolante, et <strong>1/4</strong> pour une couche intermédiaire à zip court. Tout le reste est un nom de modèle — ORIZEN, FELNOR, NITRIC, GOODS, OROKOON — sans membrane annoncée dans le titre. Ce n'est pas un défaut de la veste, c'est une limite de la liste : la fiche produit est le seul endroit où le type de membrane et l'isolation sont réellement écrits.</p>
+        <h2>Les vestes, du moins cher au plus cher</h2>
+        <table class="scores">
+            <thead><tr><th>Veste</th><th>Ce que le nom indique</th><th>Prix</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>PARKER JKT</td><td>nom de modèle seul</td><td>189,90 $</td></tr>
+            <tr>
+            <td>BASEMENT JACKET</td><td>nom de modèle seul</td><td>229,90 $</td></tr>
+            <tr>
+            <td>STORN JKT</td><td>nom de modèle seul</td><td>239,90 $</td></tr>
+            <tr>
+            <td>GLENK JKT</td><td>nom de modèle seul</td><td>249,90 $</td></tr>
+            <tr>
+            <td>ORIZEN JKT</td><td>nom de modèle seul</td><td>259,90 $</td></tr>
+            <tr>
+            <td>KLYNE 1/4 JKT</td><td>couche intermédiaire, zip court</td><td>259,90 $</td></tr>
+            <tr>
+            <td>PUFFER GRDT JKT</td><td>puffer, donc isolant</td><td>279,90 $</td></tr>
+            <tr>
+            <td>NITRIC JKT</td><td>nom de modèle seul</td><td>289,90 $</td></tr>
+            <tr>
+            <td>FELNOR JKT</td><td>nom de modèle seul</td><td>339,90 $</td></tr>
+            <tr>
+            <td>PICTURE OBJECT JKT</td><td>nom de modèle seul</td><td>369,90 $</td></tr>
+            <tr>
+            <td>OROKOON JKT</td><td>nom de modèle seul</td><td>389,90 $</td></tr>
+            <tr>
+            <td>GOODS JKT</td><td>nom de modèle seul</td><td>439,90 $</td></tr>
+            <tr>
+            <td>MERASSEN M GORE TEX JKT</td><td>membrane GORE-TEX</td><td>549,90 $</td></tr>
+            <tr>
+            <td>HURON GORE-TEX 3L JKT</td><td>GORE-TEX trois couches</td><td>689,90 $</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=be61WL9junjec5pn49aEQXs8uZxkOoxZpZH5Kzhv0buCk_aOjfHQ5GHZ2O5AjQRIVZCVtukLaso92urAXjDiLra13DhpeqxPH4NN_apg_c_c&new=https%3A%2F%2Fpicture-organic-clothing.com" target="_blank" rel="sponsored nofollow noopener">Shop Picture Organic Clothing</a>.</p>
+        <h2>Les 140 $ entre deux membranes</h2>
+        <p>La MERASSEN à <strong>549,90 $</strong> et la HURON à <strong>689,90 $</strong> portent toutes les deux GORE-TEX dans leur nom ; la seconde ajoute <strong>3L</strong>. L'écart est de 140 $, et c'est la seule paire que le nom permet de comparer directement. La question à poser avant de payer n'est pas « laquelle est la meilleure » mais « qu'est-ce que la version trois couches change pour la façon dont je porte la veste » — une réponse qui se lit sur la fiche, pas dans le tableau.</p>
+        <h2>La couche intermédiaire est le meilleur rapport</h2>
+        <p>La KLYNE 1/4 est à <strong>259,90 $</strong>, exactement le prix de l'ORIZEN, et elle ne fait pas le même travail : une couche intermédiaire prolonge la saison d'une veste que vous possédez déjà, alors qu'une veste de plus s'ajoute à celles que vous ne portez pas. Si vous avez déjà une membrane, c'est la pièce qui change le plus votre hiver pour le moins d'argent. Si vous n'avez rien, elle ne remplace pas une veste imperméable, et l'ordre s'inverse.</p>
+        <h2>Le puffer répond à une autre question</h2>
+        <p>La PUFFER GRDT à <strong>279,90 $</strong> est la seule pièce dont le nom annonce l'isolation, et c'est le piège classique : on achète un puffer en croyant acheter une protection contre la pluie. Chaleur et imperméabilité sont deux achats différents ; décidez lequel des deux vous manque avant de regarder le prix. Entre la PARKER à 189,90 $ et le puffer à 279,90 $, l'écart de 90 $ correspond à cette différence, pas à une différence de qualité.</p>
+        <p>Un détail de nommage aide à se repérer : la MERASSEN porte un <strong>M</strong> dans son intitulé, ce qui indique en général une coupe homme sur ce type de catalogue — à confirmer sur la fiche, comme le tableau de mesures. Quatorze vestes encadrées entre 189,90 $ et 689,90 $, sans trou de gamme, signifient que la question n'est jamais de trouver moins cher, mais de savoir quelle couche manque au moment où vous commandez.</p>
+        <h2>Devise, livraison et collection</h2>
+        <p>Deux points pratiques, tirés de la page : les prix sont affichés en dollars et la livraison offerte annoncée concerne les États-Unis, à partir de <strong>150 $</strong> de commande. Si vous commandez depuis la France, vérifiez la devise et les frais réels avant de valider, plutôt que de comparer des dollars à un budget en euros. La page annonce par ailleurs la collection automne-hiver 2026-2027, avec un slogan qui résume bien le catalogue : la saison change, pas les pièces. Le seuil de 150 $ correspond d'ailleurs à une veste d'entrée de gamme : une seule PARKER suffit à le franchir, ce qui rend la livraison offerte facile à atteindre sans ajouter d'accessoire.</p>
+        <h2>Avant de commander</h2>
+        <ul>
+            <li>Lisez le nom avant le prix : GORE-TEX, 3L, PUFFER et 1/4 sont les quatre seules indications techniques de la liste.</li>
+            <li>Écrivez ce que vous possédez déjà — une membrane, une doudoune, une couche intermédiaire — et achetez ce qui manque, pas ce qui est le plus cher.</li>
+            <li>Avant de payer 689,90 $, comparez avec la MERASSEN à 549,90 $ et lisez la fiche pour savoir ce que la version trois couches apporte.</li>
+            <li>Vérifiez la devise et les frais de livraison : les prix sont en dollars et l'offre de livraison gratuite annoncée vaut pour les États-Unis à partir de 150 $.</li>
+            <li>Ne prenez pas un puffer pour une veste de pluie : l'isolation et la membrane sont deux achats distincts.</li>
+        </ul>
+        <blockquote><p>Une veste ne s'achète pas au prix mais à la couche qui manque dans le placard.</p></blockquote>
+        <h2>L'ordre d'achat</h2>
+        <p>Si vous partez de zéro : une membrane d'abord, et la MERASSEN à 549,90 $ ou la HURON à 689,90 $ sont les deux seules entrées clairement étiquetées comme telles. Si vous avez déjà une veste imperméable : la KLYNE 1/4 à 259,90 $ avant tout le reste. Si vous avez froid mais que vous êtes déjà couvert : la PUFFER GRDT à 279,90 $, et la PARKER à 189,90 $ comme première veste si le budget est la contrainte principale.</p>
+        <div class="cta-strip">
+            <p><a class="btn-gold" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=be61WL9junjec5pn49aEQXs8uZxkOoxZpZH5Kzhv0buCk_aOjfHQ5GHZ2O5AjQRIVZCVtukLaso92urAXjDiLra13DhpeqxPH4NN_apg_c_c&new=https%3A%2F%2Fpicture-organic-clothing.com" target="_blank" rel="sponsored nofollow noopener">Voir la boutique Picture Organic Clothing</a></p>
+        </div>
+        <p>La collection est large et les prix montent par paliers de dix dollars entre 229,90 $ et 289,90 $, ce qui rend la comparaison facile une fois la couche choisie. Commencez par la couche, terminez par la couleur : c'est l'ordre qui évite d'acheter deux vestes pour le même usage. Les modèles sans indication de membrane ne sont pas forcément moins techniques pour autant : l'information est sur la fiche, pas dans le nom.</p>
+        <p style="font-size:13px;color:#888;">Picture Organic Clothing 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=be61WL9junjec5pn49aEQXs8uZxkOoxZpZH5Kzhv0buCk_aOjfHQ5GHZ2O5AjQRIVZCVtukLaso92urAXjDiLra13DhpeqxPH4NN_apg_c_c&new=https%3A%2F%2Fpicture-organic-clothing.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+        </main>
+    </div>
+
+<footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>VantagePicks</h4>
+                    <p>Independent editorial product review site. Evidence-led scoring, honest verdicts, no paid placements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Sections</h4>
+                    <a href="../index.html#guides">Consumer Tech</a>
+                    <a href="../index.html#guides">Home &amp; Kitchen</a>
+                    <a href="../index.html#guides">Fitness &amp; Outdoors</a>
+                    <a href="../index.html#guides">Personal Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Pages</h4>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#guides">All Reviews</a>
+                    <a href="../index.html#about">About Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="../index.html#privacy">Privacy Policy</a>
+                    <a href="../index.html#privacy">Affiliate Disclosure</a>
+                    <a href="../index.html#privacy">Disclaimer</a>
+                </div>
+            </div>
+            <div class="copyright">&copy; 2026 VantagePicks. All Rights Reserved.</div>
+        </div>
+    </footer>
+</body>
+</html>
